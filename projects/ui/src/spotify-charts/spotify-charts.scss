@@ -435,7 +435,7 @@
 
 table {
   border-collapse: collapse;
-  min-width: 720px;
+  min-width: 0;
   width: 100%;
 }
 
@@ -479,13 +479,21 @@ tbody th {
   font-size: 0.85rem;
   font-weight: 700;
   white-space: nowrap;
-  width: 70px;
+  vertical-align: middle;
+  width: 88px;
 }
 
 .rank__value {
   align-items: center;
-  display: inline-flex;
+  display: grid;
   gap: 5px;
+  grid-template-columns: 3ch 14px 3ch;
+  line-height: 1;
+  width: max-content;
+}
+
+.rank__number {
+  text-align: right;
 }
 
 .rank__movement {
@@ -789,6 +797,10 @@ td a {
   tbody .rank {
     grid-column: span 1;
     width: auto;
+  }
+
+  tbody .rank__movement {
+    transform: translateY(-1px);
   }
 
   tbody .chart-song {

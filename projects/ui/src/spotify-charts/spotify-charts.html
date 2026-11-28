@@ -125,7 +125,7 @@
                 </th>
                 <td class="rank" data-label="Rank" [attr.aria-label]="rankLabel(country.rank, country.entryStatus, country.rankDiff)">
                   <span class="rank__value">
-                    {{ country.rank }}
+                    <span class="rank__number">{{ country.rank }}</span>
                     <span class="rank__movement rank__movement--{{ rankMovement(country.entryStatus) }}" aria-hidden="true">
                       {{ rankMovement(country.entryStatus) === 'up' ? '↑' : rankMovement(country.entryStatus) === 'down' ? '↓' : '=' }}
                     </span>
@@ -185,7 +185,7 @@
             </th>
             <td class="rank" data-label="Rank" [attr.aria-label]="rankLabel(row.rank, row.entryStatus, row.rankDiff)">
               <span class="rank__value">
-                {{ row.rank }}
+                <span class="rank__number">{{ row.rank }}</span>
                 <span class="rank__movement rank__movement--{{ rankMovement(row.entryStatus) }}" aria-hidden="true">
                   {{ rankMovement(row.entryStatus) === 'up' ? '↑' : rankMovement(row.entryStatus) === 'down' ? '↓' : '=' }}
                 </span>

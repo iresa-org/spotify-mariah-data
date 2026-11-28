@@ -14,3 +14,10 @@ body {
   overflow-x: hidden;
   overflow-y: visible;
 }
+
+@media (min-width: 1025px) {
+  html,
+  body {
+    overflow-y: hidden;
+  }
+}
