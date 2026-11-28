@@ -2,6 +2,7 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { ActivatedRoute } from '@angular/router';
+import { vi } from 'vitest';
 import { SpotifyCharts } from './spotify-charts';
 
 const SONGS_URL =
@@ -15,6 +16,7 @@ describe('SpotifyCharts', () => {
   let fixture: ComponentFixture<SpotifyCharts>;
   let component: SpotifyCharts;
   let http: HttpTestingController;
+  let scrollContainer: HTMLDivElement | undefined;
 
   beforeEach(() => {
     TestBed.configureTestingModule({
@@ -30,7 +32,49 @@ describe('SpotifyCharts', () => {
     http = TestBed.inject(HttpTestingController);
   });
 
-  afterEach(() => http.verify());
+  afterEach(() => {
+    http.verify();
+    scrollContainer?.remove();
+    vi.restoreAllMocks();
+  });
+
+  it('shows a scroll-to-top button and scrolls the chart container', () => {
+    scrollContainer = document.createElement('div');
+    scrollContainer.style.overflowY = 'auto';
+    Object.defineProperty(scrollContainer, 'scrollHeight', { value: 1000 });
+    Object.defineProperty(scrollContainer, 'clientHeight', { value: 100 });
+    scrollContainer.scrollTo = vi.fn();
+    scrollContainer.append(fixture.nativeElement);
+    document.body.append(scrollContainer);
+
+    fixture.detectChanges();
+    http.expectOne((request) => request.url === SONGS_URL).flush({
+      updatedDate: '2026-01-02',
+      countries: {},
+    });
+    http.expectOne((request) => request.url === GEO_URL).flush({ features: [] });
+
+    expect(component.showScrollToTop()).toBe(false);
+    scrollContainer.scrollTop = 281;
+    window.dispatchEvent(new Event('scroll'));
+    fixture.detectChanges();
+
+    const scrollToTop = vi.spyOn(window, 'scrollTo').mockImplementation(() => undefined);
+    const button = fixture.nativeElement.querySelector('.scroll-top-btn') as HTMLButtonElement;
+    expect(button).not.toBeNull();
+    button.click();
+
+    expect(scrollContainer.scrollTo).toHaveBeenCalledWith({ top: 0, behavior: 'smooth' });
+    expect(scrollToTop).toHaveBeenCalledWith({ top: 0, behavior: 'smooth' });
+  });
+
+  it('scrolls the window when no chart container is scrollable', () => {
+    const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => undefined);
+
+    component.scrollToTop();
+
+    expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: 'smooth' });
+  });
 
   it('formats country labels, flags, numbers, and statuses', () => {
     expect(component.countryName('global')).toBe('Global');
@@ -120,7 +164,10 @@ describe('SpotifyCharts', () => {
     component.onSongSelectionChange('spotify:track:a');
     fixture.detectChanges();
     expect(component.filteredSongSections()).toHaveLength(1);
+    expect(component.selectedSongName()).toBe('Song A');
     expect(component.countries()).toBe(3);
+    component.onSongSelectionChange('all');
+    expect(component.selectedSongName()).toBe('All songs');
   });
 
   it('falls back to the mirror when the primary chart request fails', () => {

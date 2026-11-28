@@ -69,16 +69,84 @@
   gap: 8px;
   color: theme.$theme-muted;
   font-size: 0.78rem;
+  min-width: 0;
 }
 
-.song-filter select {
+.song-filter__dropdown {
+  color: theme.$theme-text;
+  min-width: 0;
+  position: relative;
+  width: 240px;
+  max-width: 100%;
+}
+
+.song-filter__trigger {
+  align-items: center;
   background: theme.$theme-bg;
   border: 1px solid theme.$theme-border;
   border-radius: 8px;
-  color: theme.$theme-text;
+  cursor: pointer;
+  display: flex;
   font: inherit;
-  min-width: 180px;
+  gap: 8px;
+  justify-content: space-between;
+  list-style: none;
   padding: 7px 10px;
+}
+
+.song-filter__trigger::-webkit-details-marker {
+  display: none;
+}
+
+.song-filter__value {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.song-filter__options {
+  background: theme.$theme-bg;
+  border: 1px solid theme.$theme-border;
+  border-radius: 8px;
+  box-shadow: theme.$theme-shadow;
+  box-sizing: border-box;
+  display: grid;
+  gap: 2px;
+  left: 0;
+  max-height: min(60vh, 320px);
+  overflow-y: auto;
+  padding: 4px;
+  position: absolute;
+  top: calc(100% + 6px);
+  width: 100%;
+  z-index: 2;
+}
+
+.song-filter__option {
+  background: transparent;
+  border: 0;
+  border-radius: 5px;
+  color: theme.$theme-text;
+  cursor: pointer;
+  font: inherit;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 8px;
+  text-align: left;
+  white-space: normal;
+}
+
+.song-filter__option:hover,
+.song-filter__option:focus-visible,
+.song-filter__option[aria-pressed='true'] {
+  background: color-mix(in srgb, theme.$theme-accent 16%, theme.$theme-bg);
+}
+
+.song-filter__trigger:focus-visible,
+.song-filter__option:focus-visible {
+  outline: 2px solid theme.$theme-accent;
+  outline-offset: 2px;
 }
 
 .panel__heading h3 {
@@ -414,10 +482,15 @@ tbody th {
   width: 70px;
 }
 
+.rank__value {
+  align-items: center;
+  display: inline-flex;
+  gap: 5px;
+}
+
 .rank__movement {
   display: inline-block;
   font-size: 1rem;
-  margin-right: 5px;
   text-align: center;
   width: 14px;
 }
@@ -493,12 +566,56 @@ td a {
   width: 1px;
 }
 
+.scroll-top-btn {
+  align-items: center;
+  background: theme.$theme-accent;
+  border: 0;
+  border-radius: 999px;
+  box-shadow: 0 10px 24px color-mix(in srgb, theme.$theme-text 20%, transparent);
+  color: theme.$theme-accent-soft;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: 1.35rem;
+  font-weight: 700;
+  height: 44px;
+  justify-content: center;
+  left: 50%;
+  padding: 0;
+  position: fixed;
+  top: calc(12px + env(safe-area-inset-top, 0px));
+  transform: translateX(-50%);
+  width: 44px;
+  z-index: 20;
+
+  &:hover,
+  &:focus-visible {
+    filter: brightness(1.03);
+    outline: none;
+  }
+}
+
 @media (max-width: 640px) {
   .page-header,
   .panel__heading {
     align-items: flex-start;
     flex-direction: column;
     gap: 14px;
+  }
+
+  .panel__heading__controls {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .song-filter {
+    flex: 1 1 180px;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .song-filter__dropdown {
+    width: 100%;
   }
 
   .song-section {
@@ -672,16 +789,6 @@ td a {
   tbody .rank {
     grid-column: span 1;
     width: auto;
-  }
-
-  tbody .rank__value {
-    align-items: center;
-    display: inline-flex;
-    gap: 5px;
-  }
-
-  tbody .rank__movement {
-    margin-right: 0;
   }
 
   tbody .chart-song {

@@ -57,15 +57,23 @@
         <h3 id="song-sections-heading">Countries charting each song</h3>
       </div>
       <div class="panel__heading__controls">
-        <label class="song-filter" for="song-filter">
-          <span>Song</span>
-          <select id="song-filter" [value]="selectedSongKey() ?? 'all'" (change)="onSongSelectionChange($any($event.target).value)">
-            <option value="all">All songs</option>
-            @for (song of songSections(); track song.key) {
-            <option [value]="song.key">{{ song.name }}</option>
-            }
-          </select>
-        </label>
+        <div class="song-filter">
+          <span id="song-filter-label">Song</span>
+          <details #songDropdown class="song-filter__dropdown">
+            <summary class="song-filter__trigger" aria-labelledby="song-filter-label song-filter-value">
+              <span id="song-filter-value" class="song-filter__value">{{ selectedSongName() }}</span>
+              <fa-icon [icon]="expandIcon" aria-hidden="true"></fa-icon>
+            </summary>
+            <div class="song-filter__options" role="group" aria-label="Choose a song">
+              <button type="button" class="song-filter__option" [attr.aria-pressed]="selectedSongKey() === null"
+                (click)="selectSong('all', songDropdown)">All songs</button>
+              @for (song of songSections(); track song.key) {
+              <button type="button" class="song-filter__option" [attr.aria-pressed]="selectedSongKey() === song.key"
+                (click)="selectSong(song.key, songDropdown)">{{ song.name }}</button>
+              }
+            </div>
+          </details>
+        </div>
         <span class="row-count">{{ filteredSongSections().length }} songs</span>
       </div>
     </div>
@@ -193,6 +201,12 @@
       </table>
     </div>
   </section>
+  }
+
+  @if (showScrollToTop()) {
+  <button type="button" class="scroll-top-btn" aria-label="Scroll back to top" (click)="scrollToTop()">
+    <span aria-hidden="true">↑</span>
+  </button>
   }
 }
 </section>

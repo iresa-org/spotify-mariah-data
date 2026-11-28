@@ -1,10 +1,11 @@
+import { DOCUMENT } from '@angular/common';
 import { HttpClient, HttpParams } from '@angular/common/http';
-import { Component, computed, DestroyRef, effect, inject, OnInit, signal } from '@angular/core';
+import { Component, computed, DestroyRef, effect, ElementRef, inject, OnInit, signal } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { ActivatedRoute } from '@angular/router';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faChevronDown, faChevronUp } from '@fortawesome/free-solid-svg-icons';
-import { catchError, Subscription, timeout } from 'rxjs';
+import { catchError, fromEvent, map, startWith, Subscription, timeout } from 'rxjs';
 
 type ChartType = 'songs' | 'artists';
 type RankMovement = 'up' | 'down' | 'tie';
@@ -129,6 +130,8 @@ const CHART_REQUEST_TIMEOUT_MS = 8000;
   styleUrl: './spotify-charts.scss',
 })
 export class SpotifyCharts implements OnInit {
+  private readonly document = inject(DOCUMENT);
+  private readonly elementRef = inject(ElementRef<HTMLElement>);
   private readonly http = inject(HttpClient);
   private readonly route = inject(ActivatedRoute);
   private readonly destroyRef = inject(DestroyRef);
@@ -142,6 +145,7 @@ export class SpotifyCharts implements OnInit {
   readonly mapFeatures = signal<MapFeature[]>([]);
   readonly loading = signal(true);
   readonly error = signal(false);
+  readonly showScrollToTop = signal(false);
   readonly expandedSongs = signal<Record<string, boolean>>({});
   readonly selectedSongKey = signal<string | null>(null);
   private geoJson: GeoJsonFeatureCollection | null = null;
@@ -242,6 +246,10 @@ export class SpotifyCharts implements OnInit {
     const songSections = this.songSections();
     return selectedSongKey ? songSections.filter((song) => song.key === selectedSongKey) : songSections;
   });
+  readonly selectedSongName = computed(() => {
+    const selectedSongKey = this.selectedSongKey();
+    return this.songSections().find((song) => song.key === selectedSongKey)?.name ?? 'All songs';
+  });
 
   readonly countries = computed(() => {
     const selectedSongKey = this.selectedSongKey();
@@ -264,6 +272,19 @@ export class SpotifyCharts implements OnInit {
   }
 
   ngOnInit(): void {
+    const scrollTarget = this.document.defaultView ?? this.document;
+    if (scrollTarget) {
+      fromEvent(scrollTarget, 'scroll', { capture: true })
+        .pipe(
+          startWith(null),
+          map(() => this.getCurrentScrollTop() > 280),
+          takeUntilDestroyed(this.destroyRef)
+        )
+        .subscribe((shouldShow) => {
+          this.showScrollToTop.set(shouldShow);
+        });
+    }
+
     this.selectedSongKey.set(null);
     const routeType = this.route.snapshot.data['chartType'];
     this.chartType.set(routeType === 'artists' ? 'artists' : 'songs');
@@ -288,6 +309,37 @@ export class SpotifyCharts implements OnInit {
         this.loading.set(false);
       },
     });
+  }
+
+  private getScrollContainer(): HTMLElement | null {
+    const host = this.elementRef.nativeElement;
+    let current: HTMLElement | null = host.parentElement;
+    while (current) {
+      const style = getComputedStyle(current);
+      if (
+        (style.overflowY === 'auto' || style.overflowY === 'scroll') &&
+        current.scrollHeight > current.clientHeight
+      ) {
+        return current;
+      }
+      current = current.parentElement;
+    }
+    return null;
+  }
+
+  private getCurrentScrollTop(): number {
+    const container = this.getScrollContainer();
+    const containerScroll = container ? container.scrollTop : 0;
+    const windowScroll = this.document.defaultView?.scrollY ?? this.document.documentElement?.scrollTop ?? 0;
+    return Math.max(containerScroll, windowScroll);
+  }
+
+  scrollToTop(): void {
+    const container = this.getScrollContainer();
+    if (container) {
+      container.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    this.document.defaultView?.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   private loadMap(payload: ChartPayload<SongEntry | ArtistEntry>): void {
@@ -363,6 +415,12 @@ export class SpotifyCharts implements OnInit {
 
   onSongSelectionChange(value: string): void {
     this.selectedSongKey.set(value === 'all' ? null : value);
+  }
+
+  selectSong(value: string, dropdown: HTMLDetailsElement): void {
+    this.onSongSelectionChange(value);
+    dropdown.open = false;
+    dropdown.querySelector('summary')?.focus();
   }
 
   rankMovement(status: string | undefined): RankMovement {
