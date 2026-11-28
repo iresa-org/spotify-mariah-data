@@ -126,7 +126,7 @@ export class Overview implements OnInit, OnDestroy {
     if (parts.length < 3) return val;
 
     const [, month, day] = parts;
-    return `${MONTH_NAMES[month] ?? month} ${day}`;
+    return `${MONTH_NAMES[String(Number(month))] ?? month} ${day}`;
   };
 
   private appBasePath(): string {

@@ -82,7 +82,22 @@
           "defaultConfiguration": "development"
         },
         "test": {
-          "builder": "@angular/build:unit-test"
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "coverage": true,
+            "coverageExclude": [
+              "**/*.html",
+              "**/projects/ui/**",
+              "**/projects/ui-shared/**",
+              "**/projects/classic-ui/**"
+            ],
+            "coverageThresholds": {
+              "statements": 80,
+              "branches": 80,
+              "functions": 80,
+              "lines": 80
+            }
+          }
         },
         "deploy": {
           "builder": "angular-cli-ghpages:deploy"
@@ -115,7 +130,16 @@
         "test": {
           "builder": "@angular/build:unit-test",
           "options": {
-            "tsConfig": "projects/ui-shared/tsconfig.spec.json"
+            "tsConfig": "projects/ui-shared/tsconfig.spec.json",
+            "runner": "vitest",
+            "coverage": true,
+            "coverageExclude": ["**/*.html"],
+            "coverageThresholds": {
+              "statements": 80,
+              "branches": 80,
+              "functions": 80,
+              "lines": 80
+            }
           }
         }
       }
@@ -146,7 +170,16 @@
         "test": {
           "builder": "@angular/build:unit-test",
           "options": {
-            "tsConfig": "projects/classic-ui/tsconfig.spec.json"
+            "tsConfig": "projects/classic-ui/tsconfig.spec.json",
+            "runner": "vitest",
+            "coverage": true,
+            "coverageExclude": ["**/*.html", "**/ui-shared/**"],
+            "coverageThresholds": {
+              "statements": 80,
+              "branches": 80,
+              "functions": 80,
+              "lines": 80
+            }
           }
         }
       }
@@ -177,7 +210,16 @@
         "test": {
           "builder": "@angular/build:unit-test",
           "options": {
-            "tsConfig": "projects/ui/tsconfig.spec.json"
+            "tsConfig": "projects/ui/tsconfig.spec.json",
+            "runner": "vitest",
+            "coverage": true,
+            "coverageExclude": ["**/*.html", "**/ui-shared/**"],
+            "coverageThresholds": {
+              "statements": 80,
+              "branches": 80,
+              "functions": 80,
+              "lines": 80
+            }
           }
         }
       }

@@ -1,6 +1,6 @@
-import { DOCUMENT } from '@angular/common';
 import { BreakpointObserver } from '@angular/cdk/layout';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { of } from 'rxjs';
 import { vi } from 'vitest';
 import { DailyDataApi, HistoricDataApi } from 'ui-shared';
@@ -27,6 +27,8 @@ describe('Tracks', () => {
     const historicDataApiStub = {
       loadAllTimeRecords: () => of({ tracks: { 'track-1': { date: '2026-08-07', change: '10' } } }),
       loadYtdRecords: () => of({ tracks: { 'track-1': { date: '2026-08-07', change: '10' } } }),
+      loadYtd: () => of({ ytd: { tracks: {}, albums: {} }, monthly: {} }),
+      loadHistorical: () => of({}),
     };
 
     await TestBed.configureTestingModule({
@@ -35,17 +37,7 @@ describe('Tracks', () => {
         { provide: DailyDataApi, useValue: dailyDataApiStub },
         { provide: HistoricDataApi, useValue: historicDataApiStub },
         { provide: BreakpointObserver, useValue: { observe: () => of({ matches: false }) } },
-        {
-          provide: DOCUMENT,
-          useValue: {
-            defaultView: {
-              addEventListener: () => undefined,
-              removeEventListener: () => undefined,
-              scrollTo: () => undefined,
-              scrollY: 0,
-            },
-          },
-        },
+        provideRouter([]),
       ],
     }).compileComponents();
 
@@ -59,7 +51,21 @@ describe('Tracks', () => {
     expect(component.hasRecord('track-1', 'ytd')).toBe(true);
   });
 
-  it('cycles a desktop column through ascending, descending, and default sorting', () => {
+  it('rejects records that are missing, undated, or not current', () => {
+    component.allTimeRecordMap.set(null);
+    expect(component.hasRecord('track-1')).toBe(false);
+
+    component.allTimeRecordMap.set({});
+    expect(component.hasRecord('missing')).toBe(false);
+
+    component.allTimeRecordMap.set({ 'track-1': { date: '', change: '0' } });
+    expect(component.hasRecord('track-1')).toBe(false);
+
+    component.allTimeRecordMap.set({ 'track-1': { date: '2025-01-01', change: '0' } });
+    expect(component.hasRecord('track-1')).toBe(false);
+  });
+
+  it('toggles a desktop column between ascending and descending sorting', () => {
     component.sortBy('name');
     expect(component.list().map(track => track.uid)).toEqual(['track-2', 'track-1']);
     expect(component.getAriaSort('name')).toBe('ascending');
@@ -67,10 +73,42 @@ describe('Tracks', () => {
     component.sortBy('name');
     expect(component.list().map(track => track.uid)).toEqual(['track-1', 'track-2']);
     expect(component.getAriaSort('name')).toBe('descending');
+  });
 
-    component.sortBy('name');
+  it('filters by track or album name and sorts numeric columns', () => {
+    component.searchQuery.set('apple');
+    expect(component.list().map(track => track.uid)).toEqual(['track-2']);
+
+    component.searchQuery.set('missing');
+    expect(component.list()).toEqual([]);
+
+    component.searchQuery.set('');
+    vi.spyOn(TestBed.inject(DailyDataApi), 'getAll').mockReturnValue([
+      { uid: 'track-1', name: 'Zebra', playcount: 100, change: 10, percent: 0, artists: [], album: { name: 'Featured album' } },
+      { uid: 'track-2', name: 'Apple', playcount: 200, change: 20, percent: 0.5, artists: [] },
+    ]);
+    component.searchQuery.set('featured');
+    expect(component.list().map(track => track.uid)).toEqual(['track-1']);
+
+    component.searchQuery.set('');
+    component.sortBy('playcount');
     expect(component.list().map(track => track.uid)).toEqual(['track-2', 'track-1']);
-    expect(component.getAriaSort('name')).toBe('none');
+    expect(component.getAriaSort('change')).toBe('none');
+  });
+
+  it('handles absent album art and invalid or current anniversary dates', () => {
+    const track = component.list()[0];
+    if (!track) {
+      throw new Error('Expected a track in the test fixture');
+    }
+
+    expect(component.getAlbumArt(track)).toBe('');
+    expect(component.isAnniversary(track)).toBe(false);
+    expect(component.isAnniversary({ ...track, firstPublishedAt: 'invalid' })).toBe(false);
+
+    const today = new Date();
+    const localDate = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}T12:00:00`;
+    expect(component.isAnniversary({ ...track, firstPublishedAt: localDate })).toBe(true);
   });
 
   it('scrolls the split view to the top when selecting a desktop track', () => {
@@ -106,7 +144,8 @@ describe('Tracks', () => {
     component.selectedTrack.set(track);
     fixture.detectChanges();
 
-    const row = [...fixture.nativeElement.querySelectorAll<HTMLTableRowElement>('tbody tr')].find(item =>
+    const rows = Array.from(fixture.nativeElement.querySelectorAll('tbody tr')) as HTMLTableRowElement[];
+    const row = rows.find(item =>
       item.querySelector('.track-name')?.textContent?.trim() === track.name
     );
     expect(row?.querySelector('[data-label="Total"] .metric__value')?.textContent?.trim()).toBe('1.23M');

@@ -4,9 +4,9 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build spotify-mariah-data",
+    "build": "npm test && ng build spotify-mariah-data",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test spotify-mariah-data --watch=false && ng test ui-shared --watch=false --build-target spotify-mariah-data:build:development && ng test ui --watch=false --build-target spotify-mariah-data:build:development && ng test classic-ui --watch=false --build-target spotify-mariah-data:build:development"
   },
   "private": true,
   "packageManager": "npm@11.13.0",
@@ -32,6 +32,7 @@
     "@angular/build": "^22.0.0",
     "@angular/cli": "^22.0.0",
     "@angular/compiler-cli": "^22.0.0",
+    "@vitest/coverage-v8": "4.1.8",
     "angular-cli-ghpages": "^3.1.0",
     "jsdom": "^28.0.0",
     "ng-packagr": "^22.0.0",

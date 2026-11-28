@@ -1,22 +1,26 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
-
+import { TestBed } from '@angular/core/testing';
 import { FileUpload } from './file-upload';
 
 describe('FileUpload', () => {
-  let component: FileUpload;
-  let fixture: ComponentFixture<FileUpload>;
+  it('emits the first selected file', () => {
+    const component = TestBed.createComponent(FileUpload).componentInstance;
+    const file = new File(['contents'], 'tracks.csv', { type: 'text/csv' });
+    const files = { item: (index: number) => index === 0 ? file : null } as FileList;
+    let selected: File | undefined;
+    component.fileSelected.subscribe((value) => (selected = value));
 
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [FileUpload],
-    }).compileComponents();
+    component.onFileSelected({ target: { files } } as unknown as Event);
 
-    fixture = TestBed.createComponent(FileUpload);
-    component = fixture.componentInstance;
-    await fixture.whenStable();
+    expect(selected).toBe(file);
   });
 
-  it('should create', () => {
-    expect(component).toBeTruthy();
+  it('does not emit when the file input is empty', () => {
+    const component = TestBed.createComponent(FileUpload).componentInstance;
+    let emitted = false;
+    component.fileSelected.subscribe(() => (emitted = true));
+
+    component.onFileSelected({ target: { files: null } } as unknown as Event);
+
+    expect(emitted).toBe(false);
   });
 });
