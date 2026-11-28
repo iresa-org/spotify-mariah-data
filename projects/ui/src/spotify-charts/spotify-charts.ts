@@ -24,6 +24,7 @@ interface SongEntry {
   appearancesOnChart: number;
   consecutiveAppearancesOnChart: number;
   entryStatus: string;
+  rankDiff?: number;
   peakDate: string;
   entryRank: number;
   entryDate: string;
@@ -37,6 +38,7 @@ interface ArtistEntry {
   peakRank: number;
   appearancesOnChart: number;
   consecutiveAppearancesOnChart: number;
+  rankDiff?: number;
 }
 
 interface CountryChart<T> {
@@ -81,6 +83,7 @@ interface ChartRow {
   appearancesOnChart?: number;
   consecutiveAppearancesOnChart?: number;
   entryStatus?: string;
+  rankDiff?: number;
   peakDate?: string;
   entryRank?: number;
   entryDate?: string;
@@ -96,6 +99,7 @@ interface SongSectionCountry {
   appearancesOnChart?: number;
   consecutiveAppearancesOnChart?: number;
   entryStatus?: string;
+  rankDiff?: number;
   peakDate?: string;
   entryRank?: number;
   entryDate?: string;
@@ -180,6 +184,7 @@ export class SpotifyCharts implements OnInit {
         appearancesOnChart: artist.appearancesOnChart,
         consecutiveAppearancesOnChart: song.consecutiveAppearancesOnChart,
         entryStatus: song.entryStatus,
+        rankDiff: entry.rankDiff,
         peakDate: song.peakDate,
         entryRank: song.entryRank,
         entryDate: song.entryDate,
@@ -215,6 +220,7 @@ export class SpotifyCharts implements OnInit {
           appearancesOnChart: song.appearancesOnChart,
           consecutiveAppearancesOnChart: song.consecutiveAppearancesOnChart,
           entryStatus: song.entryStatus,
+          rankDiff: song.rankDiff,
           peakDate: song.peakDate,
           entryRank: song.entryRank,
           entryDate: song.entryDate,
@@ -369,6 +375,11 @@ export class SpotifyCharts implements OnInit {
     const movement = this.rankMovement(status);
     const label = movement === 'up' ? 'moved up' : movement === 'down' ? 'moved down' : 'no change';
     return `Rank ${rank}, ${label}`;
+  }
+
+  rankLabel(rank: number, status: string | undefined, rankDiff: number | undefined): string {
+    const movementLabel = this.rankMovementLabel(rank, status);
+    return rankDiff === undefined ? movementLabel : `${movementLabel}, rank difference ${rankDiff}`;
   }
 
   formatDate(value: string | undefined): string {

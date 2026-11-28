@@ -434,6 +434,11 @@ tbody th {
   color: theme.$theme-muted;
 }
 
+.rank__diff {
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
 .number {
   text-align: right;
   white-space: nowrap;
