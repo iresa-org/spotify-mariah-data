@@ -21,7 +21,7 @@ export interface DailySongChartEntry {
   artists?: string[];
   streams?: number;
   uri?: string;
-  rankdiff: number | '';
+  rankDiff: string;
   previousRank?: number;
   peakRank?: number;
   appearancesOnChart?: number;
@@ -114,12 +114,16 @@ function extractEntries(body: unknown): DailySongChartEntry[] {
       artists: getArtists(metadata),
       ...(streams === undefined ? {} : { streams }),
       ...(uri === undefined ? {} : { uri }),
-      rankdiff: ''
+      rankDiff: ''
     };
     const previousRank = findNumber(chartData, ['previousRank']);
-    entry.rankdiff = previousRank === undefined || previousRank === -1
+    entry.rankDiff = previousRank === undefined || previousRank === -1
       ? ''
-      : entry.rank - previousRank;
+      : previousRank === entry.rank
+        ? ''
+        : previousRank - entry.rank > 0
+          ? `+${previousRank - entry.rank}`
+          : String(previousRank - entry.rank);
     const peakRank = findNumber(chartData, ['peakRank']);
     const appearancesOnChart = findNumber(chartData, ['appearancesOnChart']);
     const consecutiveAppearancesOnChart = findNumber(chartData, ['consecutiveAppearancesOnChart']);

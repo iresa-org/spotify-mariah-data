@@ -20,7 +20,7 @@ export interface DailyArtistChartEntry {
   name: string;
   uri?: string;
   imageUri?: string;
-  rankdiff: number | '';
+  rankDiff: string;
   previousRank?: number;
   peakRank?: number;
   appearancesOnChart?: number;
@@ -94,14 +94,18 @@ function extractEntries(body: unknown): DailyArtistChartEntry[] {
     const entry: DailyArtistChartEntry = {
       rank: findNumber(chartData, ['currentRank', 'rank', 'position', 'chartRank']) ?? index + 1,
       name,
-      rankdiff: ''
+      rankDiff: ''
     };
     const uri = findString(metadata, ['artistUri', 'uri']);
     const imageUri = findString(metadata, ['displayImageUri', 'imageUri']);
     const previousRank = findNumber(chartData, ['previousRank']);
-    entry.rankdiff = previousRank === undefined || previousRank === -1
+    entry.rankDiff = previousRank === undefined || previousRank === -1
       ? ''
-      : entry.rank - previousRank;
+      : previousRank === entry.rank
+        ? ''
+        : previousRank - entry.rank > 0
+          ? `+${previousRank - entry.rank}`
+          : String(previousRank - entry.rank);
     const peakRank = findNumber(chartData, ['peakRank']);
     const appearancesOnChart = findNumber(chartData, ['appearancesOnChart']);
     const consecutiveAppearancesOnChart = findNumber(chartData, ['consecutiveAppearancesOnChart']);
