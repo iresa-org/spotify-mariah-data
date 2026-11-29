@@ -73,6 +73,21 @@
       </p>
     </article>
 
+    @if (counts['holiday']) {
+    <article class="kpi-card">
+      <p class="kpi-card__label">Holiday</p>
+      <p class="kpi-card__value">{{ counts['holiday'].count | formatCompact }}</p>
+      <p class="kpi-card__delta" [class.kpi-card__delta--positive]="+counts['holiday'].change >= 0"
+        [class.kpi-card__delta--negative]="+counts['holiday'].change < 0">
+        {{ counts['holiday'].change | formatSignedCompact }}
+      </p>
+      <p class="kpi-card__delta" [class.kpi-card__delta--positive]="+counts['holiday'].percentChange >= 0"
+        [class.kpi-card__delta--negative]="+counts['holiday'].percentChange < 0">
+        {{ counts['holiday'].percentChange | percentWithSign }}
+      </p>
+    </article>
+    }
+
     <article class="kpi-card">
       <p class="kpi-card__label">Video Streams</p>
       <p class="kpi-card__value">{{ counts['videos'].count | formatCompact }}</p>

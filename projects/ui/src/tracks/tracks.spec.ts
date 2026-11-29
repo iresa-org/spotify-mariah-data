@@ -19,6 +19,7 @@ describe('Tracks', () => {
       getLead: () => [],
       getSolo: () => [],
       getFeatured: () => [],
+      getHoliday: () => [],
       getVideos: () => [],
       getTrackByUid: () => null,
       getLastUpdated: () => '2026-08-07',
@@ -44,6 +45,23 @@ describe('Tracks', () => {
     fixture = TestBed.createComponent(Tracks);
     component = fixture.componentInstance;
     fixture.detectChanges();
+  });
+
+  it('filters tracks by holiday category', () => {
+    const holidayTrack = {
+      uid: 'holiday-track',
+      name: 'Holiday song',
+      playcount: 50,
+      change: 5,
+      percent: 0.1,
+      artists: [],
+    };
+    vi.spyOn(TestBed.inject(DailyDataApi), 'getHoliday').mockReturnValue([holidayTrack]);
+
+    component.activeFilter.set('H');
+
+    expect(component.filterTabs.find(tab => tab.value === 'H')?.label).toBe('Holiday');
+    expect(component.list()).toEqual([holidayTrack]);
   });
 
   it('should recognize all-time and year records for the latest update day', () => {

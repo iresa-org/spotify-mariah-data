@@ -10,8 +10,11 @@ describe('Overview', () => {
     const dailyDataApi = {
       getHeaderImage: () => 'header.jpg',
       getPlayCountsByAllType: () => ({
+        total: { count: '100', change: '5', percentChange: '0.05' },
+        lead: { count: '40', change: '2', percentChange: '0.05' },
         solo: { count: '10' },
         featured: { count: '20' },
+        holiday: { count: '15', change: '3', percentChange: '0.2' },
         videos: { count: '30' },
       }),
       getTopTracks: () => [{ name: 'Top song', playcount: 100, diff: '+5' }],
@@ -55,6 +58,7 @@ describe('Overview', () => {
     component.ngOnInit();
 
     expect(component.headerImage()).toBe('header.jpg');
+    expect(component.playCounts()?.['holiday'].count).toBe('15');
     expect(component.categoryChart()).toEqual([
       { name: 'Solo', value: 10 },
       { name: 'Featured', value: 20 },

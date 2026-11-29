@@ -87,6 +87,7 @@ export class Tracks implements OnInit {
       L: this.dailyDataApi.getLead,
       S: this.dailyDataApi.getSolo,
       F: this.dailyDataApi.getFeatured,
+      H: this.dailyDataApi.getHoliday,
       V: this.dailyDataApi.getVideos,
     };
     const filtered = !query ? getterMap[filter]() : getterMap[filter]().filter(track =>

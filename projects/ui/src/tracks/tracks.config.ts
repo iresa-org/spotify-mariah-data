@@ -1,4 +1,4 @@
-export type FilterType = 'T' | 'L' | 'S' | 'F' | 'V';
+export type FilterType = 'T' | 'L' | 'S' | 'F' | 'H' | 'V';
 
 export interface FilterTab {
   label: string;
@@ -10,6 +10,7 @@ export const TRACK_CATEGORIES: FilterTab[] = [
   { label: 'Lead', value: 'L' },
   { label: 'Solo', value: 'S' },
   { label: 'Featured', value: 'F' },
+  { label: 'Holiday', value: 'H' },
   { label: 'Videos', value: 'V' },
 ];
 

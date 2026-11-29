@@ -36,6 +36,8 @@ export class DailyDataApi {
 
   private featuredList: any[] | null = null;
 
+  private holidayList: any[] | null = null;
+
   private videoList: any[] | null = null;
 
   private http = inject(HttpClient);
@@ -131,6 +133,13 @@ export class DailyDataApi {
       this.featuredList = Array.from(this.getAll()).filter(item => item.categories.includes('F'));
     }
     return this.featuredList
+  }
+
+  getHoliday = () => {
+    if (!this.holidayList) {
+      this.holidayList = Array.from(this.getAll()).filter(item => item.categories.includes('H'));
+    }
+    return this.holidayList
   }
 
   getVideos = () => {

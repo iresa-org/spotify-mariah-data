@@ -82,6 +82,23 @@ describe('DailyDataApi', () => {
           categories: ['F'],
           countMerged: true,
         },
+        {
+          trackDetails: {
+            uid: 'holiday-track',
+            itemV2: {
+              data: {
+                name: 'Holiday song',
+                artists: { items: [] },
+                albumOfTrack: { name: 'Holiday album' },
+                discNumber: 1,
+                trackNumber: 3,
+              },
+            },
+          },
+          dailyChanges: { count: 75, change: 5, percentChange: 0.1 },
+          categories: ['H'],
+          countMerged: false,
+        },
       ],
       lastUpdate: '2026-08-07',
     };
@@ -91,10 +108,11 @@ describe('DailyDataApi', () => {
       request.url === 'https://raw.githubusercontent.com/iresa-org/spotify-mariah-data/refs/heads/data/result/current.json'
     ).flush(response);
 
-    expect(service.getAll().map((track) => track.uid)).toEqual(['track-1']);
+    expect(service.getAll().map((track) => track.uid)).toEqual(['track-1', 'holiday-track']);
     expect(service.getLead().map((track) => track.uid)).toEqual(['track-1']);
     expect(service.getSolo().map((track) => track.uid)).toEqual(['track-1']);
     expect(service.getFeatured()).toEqual([]);
+    expect(service.getHoliday().map((track) => track.uid)).toEqual(['holiday-track']);
     expect(service.getVideos().map((track) => track.uid)).toEqual(['track-1']);
     expect(service.getTrackByUid('track-1')).toMatchObject({
       name: 'Mariah song',
