@@ -3,10 +3,11 @@ import type { TrackContentItem } from "./source.config.ts";
 /**
  * S: Solo
  * F: Featured
+ * H: Holiday
  * L: Lead
  * V: Video
  */
-export type TrackCategory = 'S' | 'F' | 'L' | 'V';
+export type TrackCategory = 'S' | 'F' | 'H' | 'L' | 'V';
 
 export interface BaseDailyChange {
   count: string;
