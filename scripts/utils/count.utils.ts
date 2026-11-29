@@ -1,8 +1,11 @@
 import { SELECTED_ALBUMS } from "../config/album-list.ts";
 import { SELECTED_EPS } from "../config/ep-list.ts";
+import { HOLIDAY_TRACK_EXCEPTIONS, SELECTED_HOLIDAY_ALBUMS } from "../config/holiday-list.ts";
 import type { AlbumData } from "../config/album.config.ts";
 import type { TrackContentItem, TrackArtists } from "../config/source.config.ts";
 import type { BaseDailyChange, TrackCategory, TrackDailyChange, TrackData } from "../config/track.config.ts";
+
+const selectedHolidayAlbums = new Set(SELECTED_HOLIDAY_ALBUMS);
 
 export function isBiggerNumber(number1: number | string, number2: number | string): boolean {
   return Number(number1) > Number(number2);
@@ -85,9 +88,19 @@ function containsMainArtist(artists: TrackArtists): boolean {
   return !!artists.items && !!artistName?.includes('Mariah Carey')
 }
 
+function isHolidayTrack(item: TrackContentItem): boolean {
+  const track = item.itemV2.data;
+  const albumUri = track.albumOfTrack.uri;
+  return selectedHolidayAlbums.has(albumUri) &&
+    !HOLIDAY_TRACK_EXCEPTIONS.some(exception =>
+      exception.albumUri === albumUri && exception.trackNames.includes(track.name)
+    );
+}
+
 export function getTrackCategories(item: TrackContentItem): TrackCategory[] {
   const categories: TrackCategory[] = []
-  const artists = item.itemV2.data.artists;
+  const track = item.itemV2.data;
+  const artists = track.artists;
 
   if (containsMainArtist(artists)) {
     categories.push('L')
@@ -98,8 +111,11 @@ export function getTrackCategories(item: TrackContentItem): TrackCategory[] {
   if (artists.items.length > 1 && !containsMainArtist(artists)) {
     categories.push('F')
   }
-  if (item.itemV2.data.mediaType.includes('VIDEO')) {
+  if (track.mediaType.includes('VIDEO')) {
     categories.push('V')
+  }
+  if (isHolidayTrack(item)) {
+    categories.push('H')
   }
 
   return categories

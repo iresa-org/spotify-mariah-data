@@ -7,6 +7,7 @@ export interface PlayCountOutput {
   lead: BaseDailyChange;
   solo: BaseDailyChange;
   featured: BaseDailyChange;
+  holiday: BaseDailyChange;
   videos: BaseDailyChange;
 }
 

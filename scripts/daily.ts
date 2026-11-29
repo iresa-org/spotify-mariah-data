@@ -42,6 +42,7 @@ function processUploadContent(list: SpotifyContentData[], prevFileContents: stri
   const leadList = listWoDupl.filter(item => item.categories.includes('L'))
   const soloList = leadList.filter(item => item.categories.includes('S'))
   const featuredList = listWoDupl.filter(item => item.categories.includes('F'))
+  const holidayList = listWoDupl.filter(item => item.categories.includes('H'))
   const videos = listWoDupl.filter(item => item.categories.includes('V'))
   const tracksByRelease = getAlbumsFromTracks(map);
   const albumMap = filterAlbums(tracksByRelease);
@@ -55,6 +56,7 @@ function processUploadContent(list: SpotifyContentData[], prevFileContents: stri
       lead: getTotalStreams(leadList, prevPlayCounts?.lead),
       solo: getTotalStreams(soloList, prevPlayCounts?.solo),
       featured: getTotalStreams(featuredList, prevPlayCounts?.featured),
+      holiday: getTotalStreams(holidayList, prevPlayCounts?.holiday),
       videos: getTotalStreams(videos, prevPlayCounts?.videos),
     },
     albums: convertToAlbumList(albumMap),
