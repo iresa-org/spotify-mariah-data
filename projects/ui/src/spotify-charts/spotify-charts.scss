@@ -316,6 +316,17 @@
   background: color-mix(in srgb, theme.$theme-bg 70%, transparent);
 }
 
+@media (min-width: 641px) {
+  .song-section__table {
+    table-layout: fixed;
+  }
+
+  .song-section__table th,
+  .song-section__table td {
+    width: calc(100% / 7);
+  }
+}
+
 .country-label {
   align-items: center;
   display: inline-flex;
@@ -478,9 +489,10 @@ tbody th {
   color: theme.$theme-text;
   font-size: 0.85rem;
   font-weight: 700;
+  text-align: center;
   white-space: nowrap;
   vertical-align: middle;
-  width: 88px;
+  width: auto;
 }
 
 .rank__value {
@@ -489,6 +501,7 @@ tbody th {
   gap: 5px;
   grid-template-columns: 3ch 14px 3ch;
   line-height: 1;
+  margin-inline: auto;
   width: max-content;
 }
 
@@ -521,8 +534,18 @@ tbody th {
 }
 
 .number {
+  font-variant-numeric: tabular-nums;
   text-align: right;
   white-space: nowrap;
+}
+
+.song-section__table thead th:nth-child(2),
+table thead th:nth-child(2) {
+  text-align: center;
+}
+
+.rank {
+  font-variant-numeric: tabular-nums;
 }
 
 td strong {
@@ -717,6 +740,28 @@ td a {
   }
 
   .song-section__table .number {
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+  }
+
+  .song-section__table td.rank {
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+  }
+
+  .song-section__table .rank__value {
+    margin-left: 0;
+  }
+
+  .song-section__table .rank__value,
+  tbody .rank__value {
+    grid-template-columns: max-content 14px max-content;
+  }
+
+  .song-section__table .rank__number,
+  tbody .rank__number {
     text-align: left;
   }
 
@@ -823,7 +868,19 @@ td a {
   }
 
   tbody .number {
+    align-items: flex-start;
     text-align: left;
+    width: 100%;
+  }
+
+  tbody td.rank {
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+  }
+
+  tbody .rank__value {
+    margin-left: 0;
   }
 }
 
@@ -837,6 +894,6 @@ td a {
   }
 
   tbody .rank {
-    justify-content: flex-end;
+    justify-content: flex-start;
   }
 }

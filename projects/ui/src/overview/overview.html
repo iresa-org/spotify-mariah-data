@@ -73,7 +73,6 @@
       </p>
     </article>
 
-    @if (counts['holiday']) {
     <article class="kpi-card">
       <p class="kpi-card__label">Holiday</p>
       <p class="kpi-card__value">{{ counts['holiday'].count | formatCompact }}</p>
@@ -86,7 +85,6 @@
         {{ counts['holiday'].percentChange | percentWithSign }}
       </p>
     </article>
-    }
 
     <article class="kpi-card">
       <p class="kpi-card__label">Video Streams</p>
