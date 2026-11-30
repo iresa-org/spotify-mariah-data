@@ -92,9 +92,14 @@
               <strong class="song-section__name">{{ song.name }}</strong>
               }
               @if (song.artists) { <span class="muted">{{ song.artists }}</span> }
+              <span class="song-section__count">
+                @if (song.numberOnes > 0) {
+                <span>{{ song.numberOnes }} No. 1s</span>
+                }
+                <span>{{ song.countries.length }} countries</span>
+              </span>
             </div>
           </div>
-          <span class="song-section__count">{{ song.countries.length }} countries</span>
         </header>
         @if (isSongExpanded(song.key)) {
         <div class="song-section__table-wrap" [id]="'song-section-' + song.key">
@@ -156,6 +161,11 @@
         <p class="panel__eyebrow">Daily positions</p>
         <h3 id="data-heading">Every chart appearance</h3>
       </div>
+    </div>
+    <div class="artist-chart-counts">
+      @if (artistNumberOnes() > 0) {
+      <span class="row-count">{{ artistNumberOnes() }} No. 1s</span>
+      }
       <span class="row-count">{{ rows().length }} entries</span>
     </div>
     <div class="table-wrap">

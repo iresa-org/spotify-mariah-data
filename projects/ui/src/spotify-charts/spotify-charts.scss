@@ -38,6 +38,18 @@
   white-space: nowrap;
 }
 
+.artist-chart-counts {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  margin: 12px 0 0;
+}
+
+.artist-chart-counts > span:last-child {
+  margin-left: auto;
+}
+
 .panel {
   background: theme.$theme-surface;
   border: 1px solid theme.$theme-border;
@@ -175,6 +187,21 @@
   margin-top: 12px;
 }
 
+.song-section__count {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  color: theme.$theme-muted;
+  font-size: 0.78rem;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.song-section__count > span:last-child {
+  margin-left: auto;
+}
+
 .song-section {
   background: color-mix(in srgb, theme.$theme-bg 72%, theme.$theme-surface 28%);
   border: 1px solid theme.$theme-border;
@@ -193,12 +220,15 @@
 .song-section__lead {
   align-items: center;
   display: flex;
+  flex: 1;
   gap: 10px;
   min-width: 0;
 }
 
 .song-section__identity {
+  flex: 1;
   min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .song-section__name {
@@ -210,9 +240,7 @@
 }
 
 .song-section__count {
-  color: theme.$theme-muted;
-  font-size: 0.78rem;
-  white-space: nowrap;
+  margin-top: 4px;
 }
 
 .song-section__toggle {
@@ -331,6 +359,17 @@
   align-items: center;
   display: inline-flex;
   gap: 8px;
+}
+
+.song-section__table .country-label {
+  flex-wrap: wrap;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.song-section__table .country-label > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .country-flag {
@@ -661,10 +700,6 @@ td a {
 
   .song-section__lead {
     width: 100%;
-  }
-
-  .song-section__count {
-    align-self: flex-end;
   }
 
   .song-section__table-wrap {

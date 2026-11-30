@@ -111,6 +111,7 @@ interface SongSection {
   name: string;
   artists: string;
   uri?: string;
+  numberOnes: number;
   countries: SongSectionCountry[];
 }
 
@@ -195,6 +196,7 @@ export class SpotifyCharts implements OnInit {
       };
     })).sort((a, b) => this.compareCountryRows(a, b));
   });
+  readonly artistNumberOnes = computed(() => this.rows().filter((row) => row.rank === 1).length);
 
   readonly songSections = computed<SongSection[]>(() => {
     if (!this.isSongs()) return [];
@@ -211,9 +213,11 @@ export class SpotifyCharts implements OnInit {
           name: song.name,
           artists: song.artists?.join(', ') ?? '',
           uri: song.uri,
+          numberOnes: 0,
           countries: [],
         };
 
+        if (song.rank === 1) section.numberOnes += 1;
         section.countries.push({
           countryCode,
           countryName: this.countryName(countryCode),

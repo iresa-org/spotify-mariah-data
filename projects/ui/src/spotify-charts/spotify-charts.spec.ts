@@ -105,6 +105,29 @@ describe('SpotifyCharts', () => {
     expect(component.selectedSongKey()).toBeNull();
   });
 
+  it('counts artist chart entries ranked number one', () => {
+    component.chartType.set('artists');
+    component.payload.set({
+      updatedDate: '2026-01-02',
+      countries: {
+        US: {
+          updatedDate: '2026-01-02',
+          entries: [
+            { rank: 1, name: 'Mariah Carey', uri: 'spotify:artist:mariah', previousRank: 2, peakRank: 1, appearancesOnChart: 4, consecutiveAppearancesOnChart: 2 },
+          ],
+        },
+        CA: {
+          updatedDate: '2026-01-02',
+          entries: [
+            { rank: 5, name: 'Mariah Carey', uri: 'spotify:artist:mariah', previousRank: 4, peakRank: 1, appearancesOnChart: 4, consecutiveAppearancesOnChart: 2 },
+          ],
+        },
+      },
+    });
+
+    expect(component.artistNumberOnes()).toBe(1);
+  });
+
   it('creates Spotify track links only for track URIs', () => {
     expect(component.spotifyUrl('spotify:track:abc')).toBe('https://open.spotify.com/track/abc');
     expect(component.spotifyUrl(undefined)).toBeNull();
@@ -150,12 +173,17 @@ describe('SpotifyCharts', () => {
         { properties: { ISO_A2: 'XX' }, geometry: null },
       ],
     });
+    fixture.detectChanges();
 
     expect(component.loading()).toBe(false);
     expect(component.error()).toBe(false);
     expect(component.rows().map((row) => row.countryCode)).toEqual(['global', 'CA', 'US']);
     expect(component.songSections()).toHaveLength(1);
     expect(component.songSections()[0]?.countries).toHaveLength(3);
+    expect(component.songSections()[0]?.numberOnes).toBe(1);
+    expect(Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLElement>('.song-section__count > span'))
+      .map((count) => count.textContent?.trim()))
+      .toEqual(['1 No. 1s', '3 countries']);
     expect(component.countries()).toBe(3);
     expect(component.mapFeatures().map((feature) => feature.code)).toEqual(['US', 'CA']);
     expect(component.mapFeatures()[0]?.rankBand).toBe('rank-1');
@@ -168,6 +196,17 @@ describe('SpotifyCharts', () => {
     expect(component.countries()).toBe(3);
     component.onSongSelectionChange('all');
     expect(component.selectedSongName()).toBe('All songs');
+
+    component.payload.set({
+      updatedDate: '2026-01-02',
+      countries: {
+        US: { updatedDate: '2026-01-02', entries: [{ ...song, rank: 5 }] },
+      },
+    });
+    fixture.detectChanges();
+    expect(Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLElement>('.song-section__count > span'))
+      .map((count) => count.textContent?.trim()))
+      .toEqual(['1 countries']);
   });
 
   it('falls back to the mirror when the primary chart request fails', () => {
