@@ -9,7 +9,7 @@ export const SELECTED_ALBUMS = [
   'spotify:album:31MluXLYC0ZnCSfUZ5T4GX',     // E=MC2 (Deluxe Version)
   'spotify:album:3RPImDZ7Ihh5YR5iJh1gH1',     // Memoirs of an imperfect Angel
   'spotify:album:3VOqo81Nwyx8rcZEc2l379',     // Butterfly: 25th Anniversary Expanded Edition
-  'spotify:album:6fC6BRXbuHSVobwWcwe6M7',     // Merry Christmas II You
+  'spotify:album:5OO6JkAPsGZXsqf7Mp4LHo',     // Merry Christmas II You (Japan Version)
   'spotify:album:5SwNGsGw1I8H361DKiYnnn',     // Mariah Carey
   'spotify:album:5VfesyhwiNgpEEPXlO5c84',     // Mariah Carey's Magical Christmas Special (Apple TV+ Original Soundtrack)
   'spotify:album:6MljmKZLh52AUR1v5WpWst',     // Here For It All
