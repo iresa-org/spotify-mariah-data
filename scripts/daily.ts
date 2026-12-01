@@ -1,6 +1,6 @@
 import { readFile } from "fs/promises";
 import { getLatestFile, writeToFile } from "./utils/file.utils.ts";
-import type { DailyCountOutput, GetDailyResult } from "./config/daily.config.ts";
+import { getAllDailyTracks, splitDailyTracks, type DailyCountOutput, type GetDailyResult } from "./config/daily.config.ts";
 import { extractDateFromPath, formatDate, getTomorrowDate, getYesterdayDate, parseLocalDate } from "./utils/date.utils.ts";
 import { calcDailyChanges, calcPercentChange, convertToAlbumList, filterAlbums, filterEps, getAlbumsFromTracks, getDuplicateIds, getTotalStreams, getTrackCategories, calcRankDiff, subtractNumbers } from "./utils/count.utils.ts";
 import type { ArtistContentItem, SpotifyArtistData, SpotifyContentData, SpotifyTrackData } from "./config/source.config.ts";
@@ -75,7 +75,7 @@ function processPrevTracksChanges(input: string): Map<string, TrackDailyChange> 
 
   const dailyCountOutput = JSON.parse(input) as DailyCountOutput;
 
-  dailyCountOutput.tracks.forEach((element: any) => {
+  getAllDailyTracks(dailyCountOutput).forEach(element => {
     map.set(element.uid, { count: element.count, change: element.change })
   });
   return map;
@@ -149,9 +149,9 @@ async function main() {
     writeToFile(`./result`, 'eps.json', JSON.stringify(eps))
 
     // Write to daily
-    const tracks = resp.tracks.map(track => ({ uid: track.trackDetails.uid, count: track.dailyChanges.count, change: track.dailyChanges.change }));
+    const dailyTracks = splitDailyTracks(resp.tracks);
     const dailyResult: DailyCountOutput = {
-      tracks,
+      ...dailyTracks,
       playCounts: resp.playCounts,
       monthlyListeners: resp.monthlyListeners.count,
       followers: resp.followers.count,

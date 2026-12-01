@@ -1,6 +1,6 @@
 import { readFile } from "fs/promises";
 import { getLatestFile, writeToFile } from "./utils/file.utils.ts";
-import type { DailyCountOutput } from "./config/daily.config.ts";
+import { getAllDailyTracks, type DailyCountOutput } from "./config/daily.config.ts";
 import type { RecordModel } from "./config/record.config.ts";
 import { isBiggerNumber } from "./utils/count.utils.ts";
 import { SELECTED_EPS } from "./config/ep-list.ts";
@@ -14,7 +14,7 @@ function processTrackDailyChange(dailyCountOutput: DailyCountOutput): Map<string
 
   const map = new Map<string, BaseDailyChange>();
 
-  dailyCountOutput.tracks?.forEach((element: any) => {
+  getAllDailyTracks(dailyCountOutput).forEach(element => {
     map.set(element.uid, { count: element.count, change: element.change })
   });
   return map;

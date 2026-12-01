@@ -2,7 +2,7 @@ import { readFile } from "fs/promises";
 import { promises as fs } from "fs";
 import * as path from "path";
 import { getLatestFile, getOldestFile, writeToFile } from "./utils/file.utils.ts";
-import type { DailyCountOutput } from "./config/daily.config.ts";
+import { getAllDailyTracks, type DailyCountOutput } from "./config/daily.config.ts";
 import type { AlbumData } from "./config/album.config.ts";
 import type { YTDSumModel } from "./config/ytd.config.ts";
 import { subtractNumbers } from "./utils/count.utils.ts";
@@ -16,7 +16,7 @@ function processTrackDailyChange(input: string): Map<string, BaseDailyChange> {
 
   const dailyCountOutput = JSON.parse(input) as DailyCountOutput;
 
-  dailyCountOutput.tracks.forEach((element: any) => {
+  getAllDailyTracks(dailyCountOutput).forEach(element => {
     map.set(element.uid, { count: element.count, change: element.change })
   });
   return map;
@@ -129,7 +129,7 @@ function sumTrackChangesForMonth(fileContents: DailyCountOutput[]): Record<strin
   const map = new Map<string, bigint>();
 
   for (const content of fileContents) {
-    content.tracks.forEach(track => {
+    getAllDailyTracks(content).forEach(track => {
       const current = map.get(track.uid) ?? BigInt(0);
       map.set(track.uid, current + BigInt(track.change));
     });

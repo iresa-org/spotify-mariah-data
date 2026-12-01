@@ -1,6 +1,6 @@
-import { AlbumData } from "./album.config.ts";
-import { ArtistContentItem } from "./source.config.ts";
-import { BaseDailyChange, TrackData } from "./track.config.ts";
+import type { AlbumData } from "./album.config.ts";
+import type { ArtistContentItem } from "./source.config.ts";
+import type { BaseDailyChange, TrackData } from "./track.config.ts";
 
 export interface PlayCountOutput {
   total: BaseDailyChange;
@@ -23,12 +23,15 @@ export interface GetDailyResult {
   topTracks: { uid: string, diff: string }[]
 }
 
+export interface DailyTrackOutput {
+  uid: string;
+  count: string;
+  change: string;
+}
+
 export interface DailyCountOutput {
-  tracks: {
-    uid: string;
-    count: string;
-    change: string;
-  }[];
+  tracks: DailyTrackOutput[];
+  mergedTracks?: DailyTrackOutput[];
   playCounts: PlayCountOutput,
   monthlyListeners: string,
   followers: string,
@@ -37,6 +40,26 @@ export interface DailyCountOutput {
   topTracks: {
     uid: string;
   }[]
+}
+
+export function splitDailyTracks(tracks: TrackData[]): Pick<DailyCountOutput, "tracks" | "mergedTracks"> {
+  const countedTracks: DailyTrackOutput[] = [];
+  const mergedTracks: DailyTrackOutput[] = [];
+
+  tracks.forEach(track => {
+    const output = {
+      uid: track.trackDetails.uid,
+      count: track.dailyChanges.count,
+      change: track.dailyChanges.change
+    };
+    (track.countMerged ? mergedTracks : countedTracks).push(output);
+  });
+
+  return { tracks: countedTracks, mergedTracks };
+}
+
+export function getAllDailyTracks(output: Pick<DailyCountOutput, "tracks" | "mergedTracks">): DailyTrackOutput[] {
+  return [...output.tracks, ...(output.mergedTracks ?? [])];
 }
 
 export type DailyAlbumOutput = Pick<AlbumData, "dailyChanges" | "uri"> & {

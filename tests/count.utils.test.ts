@@ -18,6 +18,7 @@ import {
 } from '../scripts/utils/count.utils.ts';
 import type { TrackContentItem } from '../scripts/config/source.config.ts';
 import type { TrackData } from '../scripts/config/track.config.ts';
+import { getAllDailyTracks, splitDailyTracks } from '../scripts/config/daily.config.ts';
 
 const holidayAlbum = 'spotify:album:6aouVhqJ9SkEUS2gAR0xBS';
 const albumUri = 'spotify:album:0O4U8aVbBcWrq38ax0T6AO';
@@ -70,7 +71,8 @@ describe('count utilities', () => {
     const first = track('first', '100', '5', { prevChange: '4' });
     const duplicate = track('duplicate', '100', '5', { prevChange: '4' });
     const independent = track('independent', '50', '3', { prevChange: '2' });
-    expect(getDuplicateIds([first, duplicate, independent])).toEqual(new Set(['duplicate']));
+    const duplicateIds = getDuplicateIds([first, duplicate, independent]);
+    expect(duplicateIds).toEqual(new Set(['duplicate']));
 
     expect(convertToAlbumList(new Map([[albumUri, [first, duplicate, independent]]]))).toEqual([
       {
@@ -79,6 +81,16 @@ describe('count utilities', () => {
         uri: albumUri
       }
     ]);
+
+    const { tracks, mergedTracks } = splitDailyTracks([
+      first,
+      { ...duplicate, countMerged: duplicateIds.has(duplicate.trackDetails.uid) },
+      independent
+    ]);
+    expect(tracks.map(item => item.uid)).toEqual(['first', 'independent']);
+    expect(mergedTracks?.map(item => item.uid)).toEqual(['duplicate']);
+    expect(tracks.reduce((sum, item) => sum + BigInt(item.change), 0n)).toBe(8n);
+    expect(getAllDailyTracks({ tracks, mergedTracks: mergedTracks ?? [] })).toHaveLength(3);
   });
 
   it('calculates daily changes and stream totals with and without a previous value', () => {

@@ -1,5 +1,5 @@
 import { readFile } from "fs/promises";
-import type { DailyCountOutput } from "./config/daily.config.ts";
+import { getAllDailyTracks, type DailyCountOutput } from "./config/daily.config.ts";
 import { getLatestFile, getOldestFile, writeToFile } from "./utils/file.utils.ts";
 import { convertObjectToMap } from "./utils/map.utils.ts";
 
@@ -11,8 +11,8 @@ async function compareDailyChanges(latestFile: string, oldestFile: string): Prom
   const latestData = JSON.parse(latestDailyChangeContents) as DailyCountOutput;
   const oldestData = JSON.parse(oldestDailyChangeContents) as DailyCountOutput;
 
-  const latestTracks = latestData.tracks;
-  const oldestTracks = oldestData.tracks;
+  const latestTracks = getAllDailyTracks(latestData);
+  const oldestTracks = getAllDailyTracks(oldestData);
 
   const oldestTrackMap = convertObjectToMap(oldestTracks.reduce((acc, track) => {
     acc[track.uid] = { count: track.count, change: track.change };
@@ -22,18 +22,19 @@ async function compareDailyChanges(latestFile: string, oldestFile: string): Prom
   let hasChanges = false;
   const arr: string[] = []
 
-  latestTracks.forEach(latestTrack => {
-    if (!oldestTrackMap.has(latestTrack.uid)) {
-      oldestTracks.push({
-        ...latestTrack
-      });
-      arr.push(latestTrack.uid)
-      hasChanges = true;
-    }
-  })
+  const addedTracks = latestTracks.filter(track => !oldestTrackMap.has(track.uid));
+  addedTracks.forEach(track => {
+    arr.push(track.uid);
+    hasChanges = true;
+  });
 
   console.log('New tracks:', arr);
-  hasChanges && writeToFile(oldestFile, '', JSON.stringify({ ...oldestData, tracks: oldestTracks }));
+  if (hasChanges) {
+    const mergedUids = new Set((latestData.mergedTracks ?? []).map(track => track.uid));
+    const tracks = [...oldestData.tracks, ...addedTracks.filter(track => !mergedUids.has(track.uid))];
+    const mergedTracks = [...(oldestData.mergedTracks ?? []), ...addedTracks.filter(track => mergedUids.has(track.uid))];
+    writeToFile(oldestFile, '', JSON.stringify({ ...oldestData, tracks, mergedTracks }));
+  }
 }
 
 async function main() {
