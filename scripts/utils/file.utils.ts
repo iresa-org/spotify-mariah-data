@@ -50,12 +50,12 @@ export async function writeToFile(dir: string, fileName: string, data: string) {
     // 'access' throws an error if the file does NOT exist
     await access(filePath);
 
-    writeDataToFile(filePath, data)
+    await writeDataToFile(filePath, data)
 
   } catch (error: any) {
     // 2. If the error code is 'ENOENT', it means the file does not exist (which is what we want)
     if (error.code === 'ENOENT') {
-      writeDataToFile(filePath, data)
+      await writeDataToFile(filePath, data)
     } else {
       // Handle other potential errors (like permission issues 'EACCES')
       console.error(`Unexpected error checking file: ${error.message}`);

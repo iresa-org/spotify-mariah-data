@@ -93,7 +93,7 @@ function isHolidayTrack(item: TrackContentItem): boolean {
   const albumUri = track.albumOfTrack.uri;
   return selectedHolidayAlbums.has(albumUri) &&
     !HOLIDAY_TRACK_EXCEPTIONS.some(exception =>
-      exception.albumUri === albumUri && exception.trackNames.includes(track.name)
+      exception.albumUri === albumUri && exception.trackNames.some(trackName => trackName === (track.name ?? ''))
     );
 }
 
@@ -211,7 +211,7 @@ export function calculateSum(arr: string[]): string {
   return String(total);
 }
 
-export function calcRankDiff(currPos: number, prevPos: number | undefined): string {
+export function calcRankDiff(currPos: number, prevPos: number | null | undefined): string {
   // Handle new entries entering the top 10
   if (prevPos === undefined || prevPos === null) {
     return 'NEW';

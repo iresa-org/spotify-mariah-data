@@ -13,9 +13,9 @@ export function extractDateFromPath(filePath: string): string {
  * @returns A Date object set to midnight local time, or null if invalid.
  */
 export function parseLocalDate(dateStr: string): Date | null {
-  const parts = dateStr.split('-');
-  if (parts.length !== 3) return null;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return null;
 
+  const parts = dateStr.split('-');
   const year = parts[0] ? parseInt(parts[0], 10) : 0;
   // Month is 0-indexed in JavaScript (0 = January, 5 = June)
   const month = parts[1] ? parseInt(parts[1], 10) - 1 : 0;
@@ -24,7 +24,9 @@ export function parseLocalDate(dateStr: string): Date | null {
   const date = new Date(year, month, day);
 
   // Check if the date is valid (e.g., avoids 2026-02-31)
-  return isNaN(date.getTime()) ? null : date;
+  return date.getFullYear() === year && date.getMonth() === month && date.getDate() === day
+    ? date
+    : null;
 }
 
 /**

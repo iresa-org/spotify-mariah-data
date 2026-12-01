@@ -40,6 +40,8 @@
     "allowImportingTsExtensions": true
   },
   "include": [
-    "scripts/**/*.ts"
+    "scripts/**/*.ts",
+    "tests/**/*.ts",
+    "vitest.config.ts"
   ],
 }
