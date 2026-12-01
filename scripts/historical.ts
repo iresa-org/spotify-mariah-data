@@ -1,128 +1,78 @@
 import { promises as fs } from 'fs';
 import * as path from 'path';
-import { extractDateFromPath } from './utils/date.utils.ts';
-import { writeToFile } from './utils/file.utils.ts';
-import { convertNestedMapToObject } from './utils/map.utils.ts';
+import { getLatestFile, writeToFile } from './utils/file.utils.ts';
 
-interface FileContentMap {
-  content: string;
-  date: string;
+interface DailySnapshot {
+  tracks: { uid: string; change: string }[];
+  monthlyListeners: string;
+  followers: string;
 }
 
-/**
- * Reads up to the latest number of files from a directory based on the date in their filename.
- * @param directoryPath The path to the folder containing the files.
- */
-async function getLatestFiles(directoryPath: string, numberOfDays: number): Promise<FileContentMap[]> {
-  try {
-    // 1. Read all file names
-    const files: string[] = await fs.readdir(directoryPath);
+type DateHistory = Record<string, string>;
+const HISTORY_DAYS_TO_KEEP = 90;
 
-    // 2. Map filenames to stat promises and resolve them concurrently
-    const statPromises = files.map(async (fileName: string) => {
-      try {
-        const fullPath = path.join(directoryPath, fileName);
-        const content = await fs.readFile(fullPath, 'utf-8');
-        return { date: extractDateFromPath(fileName), content };
-      } catch (error) {
-        console.error(`Failed to read ${fileName}:`, (error as Error).message);
-        // Return a fallback or throw depending on how you want to handle failures
-        return { date: fileName, content: null };
-      }
-    });
-
-    // 3. Resolve all stats in parallel
-    const resolvedResults = await Promise.all(statPromises);
-
-    // Filter out nulls (folders, invalid dates, or unreadable files)
-    const validFiles = resolvedResults.filter((item => item.content !== null));
-
-    // 4. Sort by date descending (latest first)
-    validFiles.sort().reverse()
-
-    // 5. Slice the top number of days
-    return validFiles.slice(0, numberOfDays);
-
-  } catch (error) {
-    console.error('Error reading the directory:', error);
-    throw error;
-  }
+function keepLatestEntries(history: DateHistory, numberOfDays: number): DateHistory {
+  return Object.fromEntries(
+    Object.entries(history)
+      .sort(([dateA], [dateB]) => dateB.localeCompare(dateA))
+      .slice(0, numberOfDays)
+  );
 }
 
-/**
- * Result structure
- * 
- * track id --- date --- change
- *          --- date --- change
- */
-function parseHistoricalTrackResults(latestFiles: FileContentMap[]) {
-  const map = new Map<string, Map<string, string>>();
+async function getLatestDailySnapshot(): Promise<{ date: string; snapshot: DailySnapshot }> {
+  const latestFile = await getLatestFile('./daily', ['.json']);
 
-  for (const file of latestFiles) {
-    const tracks = JSON.parse(file.content).tracks;
-
-    for (const track of tracks) {
-      if (map.has(track.uid)) {
-        map.set(track.uid, new Map(map.get(track.uid)?.set(file.date, track.change)))
-      } else {
-        map.set(track.uid, new Map([[file.date, track.change]]))
-      }
-    }
+  if (!latestFile) {
+    throw new Error('No daily snapshot found in ./daily');
   }
 
-  return convertNestedMapToObject(map)
-
-}
-
-/**
- * Result structure
- * 
- * date --- monthlyListeners
- */
-function parseHistoricalMonthlyListeners(latestFiles: FileContentMap[]) {
-  const map = new Map<string, string>();
-
-  for (const file of latestFiles) {
-    const listeners = JSON.parse(file.content).monthlyListeners;
-    listeners && map.set(file.date, listeners);
+  const date = path.basename(latestFile, '.json');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) {
+    throw new Error(`Latest daily snapshot has an invalid filename: ${latestFile}`);
   }
 
-  return Object.fromEntries(map)
-
-}
-
-/**
- * Result structure
- * 
- * date --- subscribers
- */
-function parseHistoricalFollowers(latestFiles: FileContentMap[]) {
-  const map = new Map<string, string>();
-
-  for (const file of latestFiles) {
-    const followers = JSON.parse(file.content).followers;
-    followers && map.set(file.date, followers);
-  }
-
-  return Object.fromEntries(map)
-
+  const content = await fs.readFile(latestFile, 'utf-8');
+  return {
+    date,
+    snapshot: JSON.parse(content) as DailySnapshot
+  };
 }
 
 async function main() {
   console.log('Update historical data...');
 
   try {
+    const [{ date, snapshot }, tracksContent, monthlyListenersContent, followersContent] = await Promise.all([
+      getLatestDailySnapshot(),
+      fs.readFile('./historical/tracks.json', 'utf-8'),
+      fs.readFile('./historical/monthlyListeners.json', 'utf-8'),
+      fs.readFile('./historical/followers.json', 'utf-8')
+    ]);
 
-    const latestFiles = await getLatestFiles('./daily', 90);
+    const trackHistory = JSON.parse(tracksContent) as Record<string, DateHistory>;
+    const monthlyListenersHistory = JSON.parse(monthlyListenersContent) as DateHistory;
+    const followersHistory = JSON.parse(followersContent) as DateHistory;
 
-    // Write to result
-    writeToFile(`./historical`, 'tracks.json', JSON.stringify(parseHistoricalTrackResults(latestFiles)))
-    writeToFile(`./historical`, 'monthlyListeners.json', JSON.stringify(parseHistoricalMonthlyListeners(latestFiles)))
-    writeToFile(`./historical`, 'followers.json', JSON.stringify(parseHistoricalFollowers(latestFiles)))
+    for (const [uid, history] of Object.entries(trackHistory)) {
+      trackHistory[uid] = keepLatestEntries(history, HISTORY_DAYS_TO_KEEP);
+    }
+
+    for (const track of snapshot.tracks) {
+      trackHistory[track.uid] = keepLatestEntries({
+        ...(trackHistory[track.uid] ?? {}),
+        [date]: track.change
+      }, HISTORY_DAYS_TO_KEEP);
+    }
+
+    monthlyListenersHistory[date] = snapshot.monthlyListeners;
+    followersHistory[date] = snapshot.followers;
+
+    writeToFile('./historical', 'tracks.json', JSON.stringify(trackHistory));
+    writeToFile('./historical', 'monthlyListeners.json', JSON.stringify(keepLatestEntries(monthlyListenersHistory, HISTORY_DAYS_TO_KEEP)));
+    writeToFile('./historical', 'followers.json', JSON.stringify(keepLatestEntries(followersHistory, HISTORY_DAYS_TO_KEEP)));
   } catch (error) {
     console.error('Error writing file:', error);
   }
 }
 
-// Run the script
 main();

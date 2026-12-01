@@ -26,6 +26,6 @@ export function convertMapToObject<T = any>(map: Map<string, T>): Record<string,
 /**
  * Converts a plain object into a Map.
  */
-export function convertObjectToMap<T = any>(obj: Record<string, T>): Map<string, T> {
+export function convertObjectToMap<T = any>(obj: Record<string, T> | null | undefined): Map<string, T> {
   return obj ? new Map(Object.entries(obj)): new Map<string, T>();
 }

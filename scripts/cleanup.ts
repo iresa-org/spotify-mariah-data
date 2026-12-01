@@ -2,9 +2,6 @@ import { readdir, rm } from 'node:fs/promises';
 import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const DAYS_TO_KEEP = 90;
-const DAILY_FILE_PATTERN = /^\d{4}-\d{2}-\d{2}\.json$/;
-
 async function listFiles(dir: string): Promise<string[]> {
   try {
     const entries = await readdir(dir, { withFileTypes: true });
@@ -19,11 +16,10 @@ export async function cleanup(rootDir = process.cwd(), dryRun = false): Promise<
   const dailyDir = path.join(rootDir, 'daily');
   const ytdDir = path.join(rootDir, 'ytd');
 
-  const dailyFiles = (await listFiles(dailyDir)).filter((name) => DAILY_FILE_PATTERN.test(name)).sort();
-  const staleDaily = dailyFiles.slice(0, Math.max(0, dailyFiles.length - DAYS_TO_KEEP));
+  const dailyFiles = await listFiles(dailyDir);
 
   const targets = [
-    ...staleDaily.map((name) => path.join(dailyDir, name)),
+    ...dailyFiles.map((name) => path.join(dailyDir, name)),
     ...(await listFiles(path.join(rootDir, 'records')))
       .filter((name) => name === 'year.json')
       .map((name) => path.join(rootDir, 'records', name)),
@@ -35,7 +31,7 @@ export async function cleanup(rootDir = process.cwd(), dryRun = false): Promise<
     if (!dryRun) await rm(target, { force: true });
   }
 
-  console.log(`${dryRun ? 'Would delete' : 'Deleted'} ${targets.length} file(s); kept ${dailyFiles.length - staleDaily.length} daily file(s).`);
+  console.log(`${dryRun ? 'Would delete' : 'Deleted'} ${targets.length} file(s); kept 0 daily file(s).`);
   return targets;
 }
 
