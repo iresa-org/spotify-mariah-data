@@ -1,6 +1,6 @@
 # Mariah Carey on Spotify - Last Updated: 2026-11-30
 Monthly Listeners: 65,520,237 (+1,159,788)<br>
-Followers: 13,541,216 (+3,603)
+Followers: 13,545,469 (+7,856)
 
 ## Streams Overview
 | Metric | Total Streams | Daily Change | % Change |
