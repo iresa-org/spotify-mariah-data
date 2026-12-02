@@ -1,94 +1,94 @@
-# Mariah Carey on Spotify - Last Updated: 2026-11-30
-Monthly Listeners: 65,520,237 (+1,159,788)<br>
-Followers: 13,541,216 (+3,603)
+# Mariah Carey on Spotify - Last Updated: 2026-12-01
+Monthly Listeners: 67,164,831 (+1,644,594)<br>
+Followers: 13,545,469 (+4,253)
 
 ## Streams Overview
 | Metric | Total Streams | Daily Change | % Change |
 |--------|---------|--------------|----------|
-| Total Streams | 14,539,953,724 | 77,588,153 | +457.27% |
-| Lead Streams | 13,209,218,192 | 76,735,237 | +488.29% |
-| Solo Streams | 11,214,060,646 | 75,550,087 | +521.62% |
-| Featured Streams | 1,329,819,706 | 852,257 | -2.98% |
-| Video Streams | 1,026,255 | 2,884 | -11.21% |
+| Total Streams | 14,488,706,487 | -51,247,237 | -166.05% |
+| Lead Streams | 13,157,006,731 | -52,211,461 | -168.04% |
+| Solo Streams | 11,161,136,351 | -52,924,295 | -170.05% |
+| Featured Streams | 1,330,783,113 | 963,407 | +13.04% |
+| Video Streams | 1,029,887 | 3,632 | +25.94% |
 
 ## Top 25 Daily Streamed Songs
 | Rank | Song | Total Streams | Change | % Change |
 |------|------|---------------|--------|----------|
-| 1 | All I Want for Christmas Is You | 2,630,528,381 | 4,809,913 | -24.27% |
-| 2 | Christmas (Baby Please Come Home) | 434,791,183 | 869,767 | -22.87% |
-| 3 | Obsessed | 1,021,029,884 | 831,828 | +9.29% |
-| 4 | We Belong Together | 1,007,013,097 | 433,759 | +10.01% |
-| 5 | I Know What You Want | 539,112,864 | 365,996 | +15.75% |
-| 6 | Santa Claus Is Comin' to Town | 135,658,750 | 345,909 | -21.53% |
-| 7 | Fantasy | 669,617,347 | 341,722 | +10.62% |
-| 8 | All I Want For Christmas Is You (SuperFestive!) Duet with Mariah Carey | 145,208,592 | 289,882 | -22.51% |
-| 9 | Oh Santa! (feat. Ariana Grande & Jennifer Hudson) | 140,795,121 | 256,052 | -13.13% |
-| 10 | My All | 329,161,317 | 243,781 | +12.36% |
-| 11 | Touch My Body | 406,914,577 | 223,802 | +14.11% |
-| 12 | O Holy Night | 172,557,595 | 212,775 | -22.16% |
-| 13 | Always Be My Baby | 554,686,597 | 177,942 | +6.27% |
-| 14 | Without You | 383,423,227 | 138,431 | +10.39% |
-| 15 | Hero | 378,810,235 | 97,691 | +7.31% |
-| 16 | Silent Night | 99,703,636 | 93,879 | -16.34% |
-| 17 | It's A Wrap | 107,025,826 | 90,480 | +12.40% |
-| 18 | One Sweet Day | 278,416,558 | 90,144 | +5.79% |
-| 19 | Bye Bye | 136,316,883 | 84,926 | +12.62% |
-| 20 | Oh Santa! | 55,421,679 | 78,763 | -21.67% |
-| 21 | Shake It Off - Radio Mix | 185,347,410 | 70,994 | +14.59% |
-| 22 | When You Believe (from The Prince Of Egypt ) | 218,327,514 | 66,516 | +8.62% |
-| 23 | It's Like That - Main Mix | 136,582,106 | 64,442 | +20.37% |
-| 24 | Joy to the World | 36,009,351 | 63,676 | -13.25% |
-| 25 | It's A Wrap - Edit | 5,754,816 | 52,508 | +5.60% |
+| 1 | All I Want for Christmas Is You | 2,636,474,222 | 5,945,841 | +23.62% |
+| 2 | Christmas (Baby Please Come Home) | 435,875,768 | 1,084,585 | +24.70% |
+| 3 | Obsessed | 1,021,871,510 | 841,626 | +1.18% |
+| 4 | We Belong Together | 1,007,461,293 | 448,196 | +3.33% |
+| 5 | Santa Claus Is Comin' to Town | 136,089,967 | 431,217 | +24.66% |
+| 6 | I Know What You Want | 539,491,147 | 378,283 | +3.36% |
+| 7 | All I Want For Christmas Is You (SuperFestive!) Duet with Mariah Carey | 145,583,843 | 375,251 | +29.45% |
+| 8 | Fantasy | 669,969,428 | 352,081 | +3.03% |
+| 9 | Oh Santa! (feat. Ariana Grande & Jennifer Hudson) | 141,120,048 | 324,927 | +26.90% |
+| 10 | O Holy Night | 172,823,252 | 265,657 | +24.85% |
+| 11 | My All | 329,409,702 | 248,385 | +1.89% |
+| 12 | Touch My Body | 407,155,726 | 241,149 | +7.75% |
+| 13 | Always Be My Baby | 554,874,285 | 187,688 | +5.48% |
+| 14 | Without You | 383,565,972 | 142,745 | +3.12% |
+| 15 | Silent Night | 99,818,233 | 114,597 | +22.07% |
+| 16 | Hero | 378,911,374 | 101,139 | +3.53% |
+| 17 | Oh Santa! - Single Version | 55,519,732 | 98,053 | +0.00% |
+| 18 | One Sweet Day | 278,509,006 | 92,448 | +2.56% |
+| 19 | It's A Wrap | 107,117,714 | 91,888 | +1.56% |
+| 20 | Bye Bye | 136,402,411 | 85,528 | +0.71% |
+| 21 | Joy to the World | 36,089,117 | 79,766 | +25.27% |
+| 22 | Shake It Off - Radio Mix | 185,423,457 | 76,047 | +7.12% |
+| 23 | It's Like That - Main Mix | 136,652,283 | 70,177 | +8.90% |
+| 24 | When You Believe (from The Prince Of Egypt ) | 218,397,281 | 69,767 | +4.89% |
+| 25 | Hark! The Herald Angels Sing / Gloria (In Excelsis Deo) | 31,844,522 | 63,535 | +24.95% |
 
 ## Album Streams
 | Album | Total Streams | Change | % Change |
 |-------|---------------|--------|----------|
-| Merry Christmas (Japan Deluxe Anniversary Edition) | 3,729,471,656 | 6,681,000 | -23.42% |
-| Merry Christmas: 30th Anniversary Edition | 3,621,172,060 | 6,567,916 | -23.64% |
-| Memoirs of an imperfect Angel | 1,294,649,593 | 986,496 | +9.49% |
-| Daydream (30th Anniversary Edition) | 1,798,839,056 | 754,132 | +8.45% |
-| The Emancipation Of Mimi (20th Anniversary Edition) | 1,585,168,318 | 680,896 | +11.47% |
-| Charmbracelet | 633,712,576 | 405,055 | +15.52% |
-| E=MC2 (Deluxe Version) | 676,851,610 | 360,011 | +13.85% |
-| Butterfly: 25th Anniversary Expanded Edition | 658,804,621 | 355,529 | +10.95% |
-| Music Box: 30th Anniversary Edition | 1,096,337,563 | 348,703 | +5.08% |
-| Mariah Carey's Magical Christmas Special (Apple TV+ Original Soundtrack) | 167,895,656 | 309,786 | -11.79% |
-| The Remixes | 315,730,216 | 142,657 | +9.44% |
-| Rainbow: 25th Anniversary Expanded Edition | 447,543,218 | 129,723 | +9.48% |
-| Mariah Carey | 223,146,199 | 82,671 | +10.16% |
-| Emotions | 211,757,797 | 76,471 | +10.07% |
-| Glitter (Deluxe Edition) | 16,407,023 | 70,132 | +10.58% |
-| Me. I Am Mariah…The Elusive Chanteuse (Deluxe) | 227,102,747 | 50,110 | +15.45% |
-| Here For It All | 56,115,837 | 27,489 | +8.57% |
-| The Rarities | 53,553,961 | 18,812 | +10.31% |
-| Caution (Japan Version) | 151,508,381 | 14,992 | +16.32% |
-| Merry Christmas II You (Japan Version) | 121,729,080 | 0 | +0.00% |
+| Merry Christmas (Japan Deluxe Anniversary Edition) | 3,737,745,559 | 8,273,903 | +23.84% |
+| Merry Christmas: 30th Anniversary Edition | 3,629,299,324 | 8,127,264 | +23.74% |
+| Memoirs of an imperfect Angel | 1,295,649,488 | 999,895 | +1.36% |
+| Daydream (30th Anniversary Edition) | 1,799,625,044 | 785,988 | +4.22% |
+| The Emancipation Of Mimi (20th Anniversary Edition) | 1,585,883,852 | 715,534 | +5.09% |
+| Charmbracelet | 634,132,444 | 419,868 | +3.66% |
+| Mariah Carey's Magical Christmas Special (Apple TV+ Original Soundtrack) | 168,297,473 | 401,817 | +29.71% |
+| E=MC2 (Deluxe Version) | 677,231,347 | 379,737 | +5.48% |
+| Butterfly: 25th Anniversary Expanded Edition | 659,170,439 | 365,818 | +2.89% |
+| Music Box: 30th Anniversary Edition | 1,096,698,712 | 361,149 | +3.57% |
+| Merry Christmas II You (Japan Version) | 121,921,002 | 191,922 | +0.00% |
+| The Remixes | 315,882,901 | 152,685 | +7.03% |
+| Rainbow: 25th Anniversary Expanded Edition | 447,682,691 | 139,473 | +7.52% |
+| Mariah Carey | 223,232,426 | 86,227 | +4.30% |
+| Emotions | 211,840,515 | 82,718 | +8.17% |
+| Glitter (Deluxe Edition) | 16,479,611 | 72,588 | +3.50% |
+| Me. I Am Mariah…The Elusive Chanteuse (Deluxe) | 227,155,183 | 52,436 | +4.64% |
+| Here For It All | 56,143,253 | 27,416 | -0.27% |
+| The Rarities | 53,574,436 | 20,475 | +8.84% |
+| Caution (Japan Version) | 151,524,170 | 15,789 | +5.32% |
 
 ## Top 25 Daily Streamed EPs
 | EP | Total Streams | Change | % Change |
 |-------|---------------|--------|----------|
-| All I Want For Christmas Is You | 2,638,207,955 | 4,828,559 | -24.19% |
-| It's A Wrap | 166,213,525 | 157,692 | +9.75% |
-| Shake It Off - EP | 186,999,604 | 71,708 | +14.72% |
-| It's Like That - EP | 138,437,080 | 66,958 | +20.48% |
-| Fantasy EP | 130,424,215 | 54,973 | +6.13% |
-| Don't Forget About Us - EP | 85,402,419 | 49,601 | +9.54% |
-| MTV Unplugged EP | 81,460,525 | 31,261 | +19.78% |
-| Breakdown EP | 72,273,249 | 29,569 | +7.69% |
-| Against All Odds (Take A Look at Me Now) EP | 111,789,052 | 28,634 | +9.17% |
-| I Still Believe EP | 57,684,691 | 26,144 | +9.73% |
-| Thank God I Found You EP | 40,244,115 | 12,272 | +3.61% |
-| Honey EP | 11,868,645 | 7,473 | +4.49% |
-| Heartbreaker EP | 21,786,392 | 6,221 | +11.37% |
-| Sweetheart EP | 16,174,513 | 6,180 | +13.64% |
-| We Belong Together - EP | 13,932,362 | 5,217 | +14.48% |
-| All My Life (Channel Tres Remix) | 961,345 | 5,103 | +18.76% |
-| Didn't Mean To Turn You On (with Rochelle Jordan) | 3,807,558 | 4,551 | +6.71% |
-| All I Want For Christmas Is You (Mariah's New Dance Mixes 2009) | 2,256,129 | 3,544 | +11.38% |
-| Mariah En Español EP | 5,136,199 | 3,438 | +22.13% |
-| My All EP | 7,414,284 | 2,724 | +12.28% |
-| Your Girl - EP | 9,294,697 | 2,560 | +7.74% |
-| Joy To The World EP | 1,630,633 | 2,100 | -9.37% |
-| I'll Be Lovin' U Long Time - EP | 3,847,765 | 1,898 | +15.17% |
-| Always Be My Baby EP | 5,217,990 | 1,853 | +8.49% |
-| Touch My Body - EP | 3,105,598 | 1,581 | +13.99% |
+| All I Want For Christmas Is You | 2,644,179,202 | 5,971,247 | +23.67% |
+| It's A Wrap | 166,369,802 | 156,277 | -0.90% |
+| Shake It Off - EP | 187,076,450 | 76,846 | +7.17% |
+| It's Like That - EP | 138,510,267 | 73,187 | +9.30% |
+| Fantasy EP | 130,484,968 | 60,753 | +10.51% |
+| Don't Forget About Us - EP | 85,455,131 | 52,712 | +6.27% |
+| MTV Unplugged EP | 81,494,161 | 33,636 | +7.60% |
+| Breakdown EP | 72,305,278 | 32,029 | +8.32% |
+| Against All Odds (Take A Look at Me Now) EP | 111,818,691 | 29,639 | +3.51% |
+| I Still Believe EP | 57,712,611 | 27,920 | +6.79% |
+| Thank God I Found You EP | 40,256,136 | 12,021 | -2.05% |
+| Honey EP | 11,877,287 | 8,642 | +15.64% |
+| Heartbreaker EP | 21,793,241 | 6,849 | +10.09% |
+| Sweetheart EP | 16,181,028 | 6,515 | +5.42% |
+| We Belong Together - EP | 13,937,975 | 5,613 | +7.59% |
+| All My Life (Channel Tres Remix) | 966,448 | 5,103 | +0.00% |
+| All I Want For Christmas Is You (Mariah's New Dance Mixes 2009) | 2,261,092 | 4,963 | +40.04% |
+| Didn't Mean To Turn You On (with Rochelle Jordan) | 3,812,156 | 4,598 | +1.03% |
+| Mariah En Español EP | 5,139,752 | 3,553 | +3.34% |
+| My All EP | 7,417,123 | 2,839 | +4.22% |
+| Your Girl - EP | 9,297,370 | 2,673 | +4.41% |
+| Joy To The World EP | 1,633,284 | 2,651 | +26.24% |
+| Always Be My Baby EP | 5,220,029 | 2,039 | +10.04% |
+| I'll Be Lovin' U Long Time - EP | 3,849,786 | 2,021 | +6.48% |
+| Touch My Body - EP | 3,107,400 | 1,802 | +13.98% |
