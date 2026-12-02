@@ -21,11 +21,14 @@ async function getLatestRecordedListeners(): Promise<number> {
   return monthlyListeners;
 }
 
-async function fetchMonthlyListenersWithRetry(): Promise<number> {
+async function fetchMonthlyListenersWithRetry(): Promise<{ monthlyListeners: number; attempts: number }> {
   let lastError: unknown;
   for (let attempt = 1; attempt <= MAX_FETCH_ATTEMPTS; attempt++) {
     try {
-      return await fetchMonthlyListeners();
+      return {
+        monthlyListeners: await fetchMonthlyListeners(),
+        attempts: attempt
+      };
     } catch (error) {
       lastError = error;
       console.error(`Fetch attempt ${attempt}/${MAX_FETCH_ATTEMPTS} failed:`, error);
@@ -37,17 +40,17 @@ async function fetchMonthlyListenersWithRetry(): Promise<number> {
   throw new Error(`Failed to fetch monthly listeners after ${MAX_FETCH_ATTEMPTS} attempts: ${lastError}`);
 }
 
-async function checkOnce(previousListeners: number): Promise<boolean> {
-  const currentListeners = await fetchMonthlyListenersWithRetry();
+async function checkOnce(previousListeners: number): Promise<{ changed: boolean; attempts: number }> {
+  const { monthlyListeners: currentListeners, attempts } = await fetchMonthlyListenersWithRetry();
 
   console.log(`Monthly listeners: ${currentListeners} (previously ${previousListeners})`);
   if (currentListeners === previousListeners) {
-    return false;
+    return { changed: false, attempts };
   }
 
   const change = currentListeners - previousListeners;
   console.log(`Monthly listeners changed by ${change >= 0 ? '+' : ''}${change.toLocaleString()}.`);
-  return true;
+  return { changed: true, attempts };
 }
 
 async function main() {
@@ -55,12 +58,17 @@ async function main() {
 
   try {
     while (true) {
-      if (await checkOnce(previousListeners)) {
+      const result = await checkOnce(previousListeners);
+      if (result.changed) {
         if (process.env.GITHUB_OUTPUT) {
           await appendFile(process.env.GITHUB_OUTPUT, 'changed=true\n');
         }
-        console.log(`Monthly listener change detected. Exiting in ${EXIT_DELAY_MS / 60000} minutes.`);
-        await new Promise((resolve) => setTimeout(resolve, EXIT_DELAY_MS));
+        if (result.attempts > 1) {
+          console.log(`Monthly listener change detected after ${result.attempts} attempts. Exiting in ${EXIT_DELAY_MS / 60000} minutes.`);
+          await new Promise((resolve) => setTimeout(resolve, EXIT_DELAY_MS));
+        } else {
+          console.log('Monthly listener change detected on the first attempt. Exiting without delay.');
+        }
         return;
       }
 
