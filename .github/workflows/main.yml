@@ -4,8 +4,8 @@ name: Scan for stats
 
 on:
   schedule:
-    # 08:30 UTC daily (3:30 AM EST / 4:30 AM EDT). Scheduled runs can still be delayed.
-    - cron: "30 8 * * *"
+    # 15:30 UTC daily (10:30 AM EST). Scheduled runs can still be delayed.
+    - cron: "30 15 * * *"
   workflow_dispatch: # Enables the manual trigger button
 
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
