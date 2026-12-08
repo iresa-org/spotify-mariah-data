@@ -7,6 +7,7 @@ import { clearFilesFromFolder } from './utils/file.utils.ts';
 const PLAYLIST_URL = 'https://open.spotify.com/playlist/4W9ZFDZXQ5qxHzY6Lvtz2E?si=96fd5341d67e4e62&nd=1&dlsi=18b7dd86d16248b9';
 const ARTIST_URL = 'https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ';
 const ARTIST_LOAD_DELAY = Number(process.env.SPOTIFY_ARTIST_LOAD_DELAY_MS ?? '5000');
+const RESNAPSHOT_DELAY_MS = Number(process.env.SPOTIFY_RESNAPSHOT_DELAY_MS ?? '120000');
 const UPLOAD_DIR = path.join(process.cwd(), 'upload');
 const SCROLL_STEP = Number(process.env.SPOTIFY_SCROLL_STEP ?? '1400');
 const SCROLL_DELAY = Number(process.env.SPOTIFY_SCROLL_DELAY_MS ?? '700');
@@ -213,6 +214,13 @@ async function main() {
   try {
     await gotoWithRetry(page, PLAYLIST_URL);
     await acceptCookies(page);
+    await page.waitForTimeout(SCROLL_DELAY);
+    await scrollToBottom(page);
+
+    console.log(`Waiting ${RESNAPSHOT_DELAY_MS}ms before re-scanning the playlist.`);
+    await page.waitForTimeout(RESNAPSHOT_DELAY_MS);
+    console.log('Re-scanning playlist for updated playcounts...');
+    await gotoWithRetry(page, PLAYLIST_URL);
     await page.waitForTimeout(SCROLL_DELAY);
     await scrollToBottom(page);
 

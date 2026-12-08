@@ -10,6 +10,7 @@ import {
   filterEps,
   getAlbumsFromTracks,
   getDuplicateIds,
+  getHighestPlaycount,
   getTotalStreams,
   getTrackCategories,
   isBiggerNumber,
@@ -91,6 +92,7 @@ describe('count utilities', () => {
 
   it('calculates daily changes and stream totals with or without prior values', () => {
     const source = track('one', '125', '0').trackDetails;
+    expect(getHighestPlaycount('90', '125', undefined)).toBe('125');
     expect(calcDailyChanges(source, new Map())).toEqual({
       count: '125',
       change: '0',
@@ -102,6 +104,15 @@ describe('count utilities', () => {
       change: '25',
       prevChange: '10',
       percentChange: '1.5'
+    });
+    expect(calcDailyChanges(
+      track('one', '90', '0').trackDetails,
+      new Map([['one', { count: '100', change: '10' }]])
+    )).toEqual({
+      count: '100',
+      change: '0',
+      prevChange: '10',
+      percentChange: '-1'
     });
     expect(getTotalStreams([track('a', '12', '0'), track('b', '8', '0')])).toEqual({
       count: '20',
