@@ -2,7 +2,7 @@ import { readFile } from "fs/promises";
 import { getLatestFile, writeToFile } from "./utils/file.utils.ts";
 import type { DailyCountOutput, GetDailyResult } from "./config/daily.config.ts";
 import { extractDateFromPath, formatDate, getTomorrowDate, getYesterdayDate, parseLocalDate } from "./utils/date.utils.ts";
-import { calcDailyChanges, calcPercentChange, convertToAlbumList, filterAlbums, filterEps, getAlbumsFromTracks, getDuplicateIds, getTotalStreams, getTrackCategories, calcRankDiff, subtractNumbers } from "./utils/count.utils.ts";
+import { calcDailyChanges, calcPercentChange, convertToAlbumList, filterAlbums, filterEps, getAlbumsFromTracks, getDuplicateIds, getHighestPlaycount, getTotalStreams, getTrackCategories, calcRankDiff, subtractNumbers } from "./utils/count.utils.ts";
 import type { ArtistContentItem, SpotifyArtistData, SpotifyContentData, SpotifyTrackData } from "./config/source.config.ts";
 import type { BaseDailyChange, TrackDailyChange, TrackData } from "./config/track.config.ts";
 import { extractHarContent } from "./utils/har-reader.utils.ts";
@@ -11,10 +11,19 @@ function processTrackContent(el: SpotifyTrackData, prevMap: Map<string, TrackDai
   const content = el.data.playlistV2?.content;
   if (content?.items) {
     content.items.forEach((item) => {
+      const previousSnapshot = map.get(item.uid);
+      const highestCount = getHighestPlaycount(
+        item.itemV2.data.playcount,
+        previousSnapshot?.dailyChanges.count,
+        prevMap.get(item.uid)?.count
+      );
+      const trackDetails = highestCount === item.itemV2.data.playcount
+        ? item
+        : { ...item, itemV2: { ...item.itemV2, data: { ...item.itemV2.data, playcount: highestCount } } };
       map.set(item.uid, {
-        trackDetails: item,
-        dailyChanges: calcDailyChanges(item, prevMap),
-        categories: getTrackCategories(item)
+        trackDetails,
+        dailyChanges: calcDailyChanges(trackDetails, prevMap),
+        categories: getTrackCategories(trackDetails)
       });
     })
   }

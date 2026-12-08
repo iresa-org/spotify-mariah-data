@@ -19,6 +19,11 @@ export function subtractNumbers(number1: string, number2: string): BigInt {
   return BigInt(number2) - BigInt(number1)
 }
 
+export function getHighestPlaycount(...playcounts: (string | undefined)[]): string {
+  return playcounts.reduce<string>((highest, playcount) =>
+    playcount !== undefined && BigInt(playcount) > BigInt(highest) ? playcount : highest, '0');
+}
+
 function getDuplicates(map: Map<string, string[]>): Set<string> {
   const arr: string[] = [];
   for (let [_, value] of map) {
@@ -65,13 +70,13 @@ export function getTotalStreams(list: TrackData[], previousTotal?: BaseDailyChan
 
 export function calcDailyChanges(item: TrackContentItem, prevMap: Map<string, TrackDailyChange>): TrackDailyChange {
   const { uid, itemV2 } = item;
-  let prevTotal = BigInt(item.itemV2.data.playcount), prevChange = BigInt(0);
+  const currTotal = getHighestPlaycount(itemV2?.data?.playcount, prevMap.get(uid)?.count);
+  let prevTotal = BigInt(currTotal), prevChange = BigInt(0);
   if (prevMap.has(uid)) {
     const prev = prevMap.get(uid);
     prevTotal = BigInt(prev!.count);
     prevChange = BigInt(prev!.change);
   }
-  const currTotal = itemV2?.data?.playcount || 0;
   const change = BigInt(currTotal) - BigInt(prevTotal);
   const percentChange = calcPercentChange(prevChange, change)
 

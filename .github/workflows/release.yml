@@ -14,6 +14,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     permissions:
+      actions: write
       contents: write
       pull-requests: write
     steps:
@@ -104,10 +105,11 @@ jobs:
 
           existing_pr=$(gh pr list --base data --head test_data --state open --json number --jq '.[0].number')
           if [ -n "$existing_pr" ]; then
-            echo "PR #$existing_pr already exists, skipping."
-            exit 0
+            echo "PR #$existing_pr already exists."
+          else
+            gh pr create --base data --head test_data \
+              --title "Clean up data after $VERSION release" \
+              --body "Automated cleanup after cutting release $VERSION: keeps the latest 90 daily files, removes records/year.json and all ytd files."
           fi
 
-          gh pr create --base data --head test_data \
-            --title "Clean up data after $VERSION release" \
-            --body "Automated cleanup after cutting release $VERSION: keeps the latest 90 daily files, removes records/year.json and all ytd files."
+          gh workflow run test-data-pr.yml --ref "$BRANCH_NAME"
