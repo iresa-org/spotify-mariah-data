@@ -15,6 +15,11 @@ export const routes: Routes = [
                 loadComponent: () => import('classic-ui').then((c) => c.Albums),
                 title: 'Albums',
             },
+            {
+                path: 'eps',
+                loadComponent: () => import('classic-ui').then((c) => c.Eps),
+                title: 'EPs',
+            },
             { path: '', redirectTo: 'tracks', pathMatch: 'full' },
         ]
     },

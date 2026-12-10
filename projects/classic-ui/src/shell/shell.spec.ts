@@ -12,6 +12,7 @@ describe('Shell', () => {
   let dailyDataApi: {
     loadTracks: () => ReturnType<DailyDataApi['loadTracks']>;
     loadAlbums: () => ReturnType<DailyDataApi['loadAlbums']>;
+    loadEps: () => ReturnType<DailyDataApi['loadEps']>;
     getLastUpdated: () => string;
   };
 
@@ -19,6 +20,7 @@ describe('Shell', () => {
     dailyDataApi = {
       loadTracks: () => of(true),
       loadAlbums: () => of([]),
+      loadEps: vi.fn(() => of([])),
       getLastUpdated: () => '2026-08-07',
     };
     await TestBed.configureTestingModule({
@@ -40,10 +42,11 @@ describe('Shell', () => {
     fixture.detectChanges();
   });
 
-  it('loads tracks and albums before marking the shell ready', () => {
+  it('loads tracks, albums, and EPs before marking the shell ready', () => {
     expect(component.loaded()).toBe(true);
     expect(component.loadError()).toBe(false);
     expect(component.lastUpdated()).toBe('2026-08-07');
+    expect(dailyDataApi.loadEps).toHaveBeenCalled();
   });
 
   it('shows or hides the scroll button based on the document scroll position', () => {

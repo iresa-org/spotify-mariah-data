@@ -4,6 +4,15 @@
     padding: 16px;
 }
 
+@media (min-width: 1025px) {
+    :host {
+        height: 100vh;
+        height: 100dvh;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+}
+
 .menu {
 
     width: 100%;

@@ -17,6 +17,8 @@ export class Shell implements OnInit {
 
   scrollTopBtn = viewChild<ElementRef<HTMLButtonElement>>('scrollTop');
 
+  host = inject(ElementRef<HTMLElement>);
+
   dailyDataApi = inject(DailyDataApi);
 
   loaded = signal<boolean>(false);
@@ -34,13 +36,19 @@ export class Shell implements OnInit {
     this.onWindowScroll();
   }
 
+  @HostListener('scroll')
+  onHostScroll() {
+    this.onWindowScroll();
+  }
+
   ngOnInit() {
     this.loadTracks();
   }
 
   loadTracks() {
     this.dailyDataApi.loadTracks().pipe(
-      switchMap(() => this.dailyDataApi.loadAlbums())
+      switchMap(() => this.dailyDataApi.loadAlbums()),
+      switchMap(() => this.dailyDataApi.loadEps())
     ).subscribe({
       complete: () => {
         this.lastUpdated.set(this.dailyDataApi.getLastUpdated())
@@ -51,13 +59,21 @@ export class Shell implements OnInit {
   }
 
   scrollToTop() {
-    this.window.scrollTo({ top: 0, behavior: 'smooth' });
+    const hostElement = this.host.nativeElement;
+    if (hostElement.scrollHeight > hostElement.clientHeight) {
+      hostElement.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      this.window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   }
 
   onWindowScroll() {
     if (this.scrollTopBtn()?.nativeElement) {
       const document = this.window.document;
-      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+      const scrollTop = this.host.nativeElement.scrollTop
+        || document.body.scrollTop
+        || document.documentElement.scrollTop;
+      if (scrollTop > 100) {
         this.renderer.setStyle(this.scrollTopBtn()!.nativeElement, 'display', 'block');
       } else {
         this.renderer.setStyle(this.scrollTopBtn()?.nativeElement, 'display', 'none');

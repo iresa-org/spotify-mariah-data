@@ -8,6 +8,10 @@
                 {{counts.solo.change | numberWithSign}}</a></li>
         <li><a href="javascript:void(0)" (click)="changeList('F')">Featured {{counts.featured.count | number}}
                 {{counts.featured.change | numberWithSign}}</a></li>
+        @if (counts.holiday) {
+        <li><a href="javascript:void(0)" (click)="changeList('H')">Holiday {{counts.holiday.count | number}}
+                {{counts.holiday.change | numberWithSign}}</a></li>
+        }
         <li><a href="javascript:void(0)" (click)="changeList('V')">Videos <span
                     style="display: block;">{{counts.videos.count | number}}</span>
                 <span style="display: block;">{{counts.videos.change | numberWithSign}}</span></a></li>

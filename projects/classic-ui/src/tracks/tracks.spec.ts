@@ -11,6 +11,7 @@ describe('Tracks', () => {
     lead: { count: 100, change: 10 },
     solo: { count: 80, change: 8 },
     featured: { count: 70, change: 7 },
+    holiday: { count: 40, change: 4 },
     videos: { count: 50, change: 5 },
   };
   const tracks = [
@@ -24,6 +25,7 @@ describe('Tracks', () => {
       getLead: () => [tracks[0]],
       getSolo: () => [],
       getFeatured: () => [tracks[1]],
+      getHoliday: () => [tracks[0]],
       getVideos: () => [],
       getPlayCountsByAllType: () => categories,
     };
@@ -44,6 +46,11 @@ describe('Tracks', () => {
 
   it('replaces the list when a category is selected', () => {
     component.changeList('L');
+    expect(component.list().map(track => track.uid)).toEqual(['track-1']);
+  });
+
+  it('replaces the list when holiday is selected', () => {
+    component.changeList('H');
     expect(component.list().map(track => track.uid)).toEqual(['track-1']);
   });
 });

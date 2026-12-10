@@ -1,0 +1,56 @@
+table.table-striped {
+    border-collapse: separate;
+    width: 100%;
+
+    tr {
+        text-align: left;
+    }
+
+    th,
+    td {
+        padding: 4px;
+    }
+
+    tbody tr:nth-child(odd) td,
+    tbody tr:nth-child(odd) th {
+        background-color: #f9f9f9;
+    }
+}
+
+@media only screen and (max-width: 800px) {
+    table.table-striped {
+        thead,
+        tbody,
+        th,
+        td,
+        tr {
+            display: block;
+        }
+
+        thead tr {
+            position: absolute;
+            top: -9999px;
+            left: -9999px;
+        }
+
+        td {
+            border: none;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 30%;
+            white-space: normal;
+            text-align: left;
+        }
+
+        td:before {
+            position: absolute;
+            left: 4px;
+            width: 45%;
+            padding-right: 8px;
+            white-space: nowrap;
+            text-align: left;
+            font-weight: bold;
+            content: attr(data-title);
+        }
+    }
+}

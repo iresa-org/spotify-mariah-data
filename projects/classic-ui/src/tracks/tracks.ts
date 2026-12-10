@@ -16,13 +16,14 @@ export class Tracks {
 
   counts = this.dailyDataApi.getPlayCountsByAllType();
 
-  changeList(type: 'T' | 'L' | 'S' | 'F' | 'V'): void {
+  changeList(type: 'T' | 'L' | 'S' | 'F' | 'V' | 'H'): void {
     const map = {
       'T': this.dailyDataApi.getAll,
       'L': this.dailyDataApi.getLead,
       'S': this.dailyDataApi.getSolo,
       'F': this.dailyDataApi.getFeatured,
-      'V': this.dailyDataApi.getVideos
+      'V': this.dailyDataApi.getVideos,
+      'H': this.dailyDataApi.getHoliday
     }
     this.list.set(this.transformList(map[type]()))
   }
