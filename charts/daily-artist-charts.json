@@ -1,90 +1,90 @@
 {
-  "updatedDate": "2026-12-08",
+  "updatedDate": "2026-12-09",
   "countries": {
     "global": {
       "entries": [
         {
-          "rank": 46,
+          "rank": 49,
           "name": "Mariah Carey",
-          "rankDiff": "+4",
+          "rankDiff": "-3",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 50,
+          "previousRank": 46,
           "peakRank": 3,
-          "appearancesOnChart": 357,
-          "consecutiveAppearancesOnChart": 38,
-          "entryStatus": "MOVED_UP"
+          "appearancesOnChart": 358,
+          "consecutiveAppearancesOnChart": 39,
+          "entryStatus": "MOVED_DOWN"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "AU": {
       "entries": [
         {
           "rank": 49,
           "name": "Mariah Carey",
-          "rankDiff": "+2",
+          "rankDiff": "",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 51,
+          "previousRank": 49,
           "peakRank": 2,
-          "appearancesOnChart": 1126,
-          "consecutiveAppearancesOnChart": 56,
-          "entryStatus": "MOVED_UP"
+          "appearancesOnChart": 1127,
+          "consecutiveAppearancesOnChart": 57,
+          "entryStatus": "NO_CHANGE"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "AT": {
       "entries": [
         {
-          "rank": 13,
+          "rank": 30,
           "name": "Mariah Carey",
-          "rankDiff": "+8",
+          "rankDiff": "-17",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 21,
+          "previousRank": 13,
           "peakRank": 2,
-          "appearancesOnChart": 287,
-          "consecutiveAppearancesOnChart": 38,
-          "entryStatus": "MOVED_UP"
+          "appearancesOnChart": 288,
+          "consecutiveAppearancesOnChart": 39,
+          "entryStatus": "MOVED_DOWN"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "BE": {
       "entries": [
         {
-          "rank": 59,
+          "rank": 53,
           "name": "Mariah Carey",
-          "rankDiff": "+4",
+          "rankDiff": "+6",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 63,
+          "previousRank": 59,
           "peakRank": 2,
-          "appearancesOnChart": 322,
-          "consecutiveAppearancesOnChart": 38,
+          "appearancesOnChart": 323,
+          "consecutiveAppearancesOnChart": 39,
           "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "BG": {
       "entries": [
         {
-          "rank": 152,
+          "rank": 160,
           "name": "Mariah Carey",
-          "rankDiff": "-6",
+          "rankDiff": "-8",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 146,
+          "previousRank": 152,
           "peakRank": 8,
-          "appearancesOnChart": 191,
-          "consecutiveAppearancesOnChart": 13,
+          "appearancesOnChart": 192,
+          "consecutiveAppearancesOnChart": 14,
           "entryStatus": "MOVED_DOWN"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "CA": {
       "entries": [
@@ -96,303 +96,320 @@
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
           "previousRank": 31,
           "peakRank": 5,
-          "appearancesOnChart": 358,
-          "consecutiveAppearancesOnChart": 38,
+          "appearancesOnChart": 359,
+          "consecutiveAppearancesOnChart": 39,
           "entryStatus": "NO_CHANGE"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "CZ": {
       "entries": [
         {
-          "rank": 91,
-          "name": "Mariah Carey",
-          "rankDiff": "+1",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 92,
-          "peakRank": 8,
-          "appearancesOnChart": 198,
-          "consecutiveAppearancesOnChart": 13,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "DK": {
-      "entries": [
-        {
-          "rank": 29,
-          "name": "Mariah Carey",
-          "rankDiff": "-1",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 28,
-          "peakRank": 5,
-          "appearancesOnChart": 330,
-          "consecutiveAppearancesOnChart": 38,
-          "entryStatus": "MOVED_DOWN"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "EE": {
-      "entries": [
-        {
-          "rank": 98,
-          "name": "Mariah Carey",
-          "rankDiff": "+2",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 100,
-          "peakRank": 6,
-          "appearancesOnChart": 182,
-          "consecutiveAppearancesOnChart": 12,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "FI": {
-      "entries": [
-        {
-          "rank": 112,
-          "name": "Mariah Carey",
-          "rankDiff": "+5",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 117,
-          "peakRank": 5,
-          "appearancesOnChart": 223,
-          "consecutiveAppearancesOnChart": 20,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "FR": {
-      "entries": [
-        {
-          "rank": 110,
-          "name": "Mariah Carey",
-          "rankDiff": "+3",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 113,
-          "peakRank": 4,
-          "appearancesOnChart": 211,
-          "consecutiveAppearancesOnChart": 18,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "DE": {
-      "entries": [
-        {
-          "rank": 36,
-          "name": "Mariah Carey",
-          "rankDiff": "+1",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 37,
-          "peakRank": 2,
-          "appearancesOnChart": 264,
-          "consecutiveAppearancesOnChart": 29,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "GR": {
-      "entries": [
-        {
-          "rank": 168,
-          "name": "Mariah Carey",
-          "rankDiff": "+2",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 170,
-          "peakRank": 32,
-          "appearancesOnChart": 216,
-          "consecutiveAppearancesOnChart": 11,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "HK": {
-      "entries": [
-        {
-          "rank": 127,
-          "name": "Mariah Carey",
-          "rankDiff": "-6",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 121,
-          "peakRank": 8,
-          "appearancesOnChart": 440,
-          "consecutiveAppearancesOnChart": 20,
-          "entryStatus": "MOVED_DOWN"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "HU": {
-      "entries": [
-        {
-          "rank": 70,
-          "name": "Mariah Carey",
-          "rankDiff": "-1",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 69,
-          "peakRank": 2,
-          "appearancesOnChart": 244,
-          "consecutiveAppearancesOnChart": 20,
-          "entryStatus": "MOVED_DOWN"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "IS": {
-      "entries": [
-        {
-          "rank": 42,
+          "rank": 81,
           "name": "Mariah Carey",
           "rankDiff": "+10",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 52,
-          "peakRank": 10,
-          "appearancesOnChart": 256,
-          "consecutiveAppearancesOnChart": 28,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "IE": {
-      "entries": [
-        {
-          "rank": 32,
-          "name": "Mariah Carey",
-          "rankDiff": "-2",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 30,
-          "peakRank": 2,
-          "appearancesOnChart": 459,
-          "consecutiveAppearancesOnChart": 38,
-          "entryStatus": "MOVED_DOWN"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "IT": {
-      "entries": [
-        {
-          "rank": 38,
-          "name": "Mariah Carey",
-          "rankDiff": "+39",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 77,
-          "peakRank": 7,
-          "appearancesOnChart": 175,
-          "consecutiveAppearancesOnChart": 11,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "JP": {
-      "entries": [
-        {
-          "rank": 132,
-          "name": "Mariah Carey",
-          "rankDiff": "+1",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 133,
-          "peakRank": 13,
-          "appearancesOnChart": 269,
-          "consecutiveAppearancesOnChart": 20,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "LV": {
-      "entries": [
-        {
-          "rank": 100,
-          "name": "Mariah Carey",
-          "rankDiff": "+22",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 122,
-          "peakRank": 5,
-          "appearancesOnChart": 205,
+          "previousRank": 91,
+          "peakRank": 8,
+          "appearancesOnChart": 199,
           "consecutiveAppearancesOnChart": 14,
           "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
-    "LT": {
+    "DK": {
       "entries": [
         {
-          "rank": 64,
+          "rank": 26,
           "name": "Mariah Carey",
-          "rankDiff": "+10",
+          "rankDiff": "+3",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 74,
-          "peakRank": 4,
-          "appearancesOnChart": 222,
-          "consecutiveAppearancesOnChart": 18,
+          "previousRank": 29,
+          "peakRank": 5,
+          "appearancesOnChart": 331,
+          "consecutiveAppearancesOnChart": 39,
           "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
-    "LU": {
+    "EE": {
       "entries": [
         {
-          "rank": 38,
+          "rank": 94,
           "name": "Mariah Carey",
-          "rankDiff": "-3",
+          "rankDiff": "+4",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 35,
-          "peakRank": 2,
-          "appearancesOnChart": 175,
+          "previousRank": 98,
+          "peakRank": 6,
+          "appearancesOnChart": 183,
           "consecutiveAppearancesOnChart": 13,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "FI": {
+      "entries": [
+        {
+          "rank": 108,
+          "name": "Mariah Carey",
+          "rankDiff": "+4",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 112,
+          "peakRank": 5,
+          "appearancesOnChart": 224,
+          "consecutiveAppearancesOnChart": 21,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "FR": {
+      "entries": [
+        {
+          "rank": 99,
+          "name": "Mariah Carey",
+          "rankDiff": "+11",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 110,
+          "peakRank": 4,
+          "appearancesOnChart": 212,
+          "consecutiveAppearancesOnChart": 19,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "DE": {
+      "entries": [
+        {
+          "rank": 33,
+          "name": "Mariah Carey",
+          "rankDiff": "+3",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 36,
+          "peakRank": 2,
+          "appearancesOnChart": 265,
+          "consecutiveAppearancesOnChart": 30,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "GR": {
+      "entries": [
+        {
+          "rank": 178,
+          "name": "Mariah Carey",
+          "rankDiff": "-10",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 168,
+          "peakRank": 32,
+          "appearancesOnChart": 217,
+          "consecutiveAppearancesOnChart": 12,
           "entryStatus": "MOVED_DOWN"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
-    "MY": {
+    "HK": {
       "entries": [
         {
-          "rank": 136,
+          "rank": 123,
+          "name": "Mariah Carey",
+          "rankDiff": "+4",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 127,
+          "peakRank": 8,
+          "appearancesOnChart": 441,
+          "consecutiveAppearancesOnChart": 21,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "HU": {
+      "entries": [
+        {
+          "rank": 71,
+          "name": "Mariah Carey",
+          "rankDiff": "-1",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 70,
+          "peakRank": 2,
+          "appearancesOnChart": 245,
+          "consecutiveAppearancesOnChart": 21,
+          "entryStatus": "MOVED_DOWN"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "IS": {
+      "entries": [
+        {
+          "rank": 39,
+          "name": "Mariah Carey",
+          "rankDiff": "+3",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 42,
+          "peakRank": 10,
+          "appearancesOnChart": 257,
+          "consecutiveAppearancesOnChart": 29,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "IE": {
+      "entries": [
+        {
+          "rank": 29,
+          "name": "Mariah Carey",
+          "rankDiff": "+3",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 32,
+          "peakRank": 2,
+          "appearancesOnChart": 460,
+          "consecutiveAppearancesOnChart": 39,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "IT": {
+      "entries": [
+        {
+          "rank": 105,
+          "name": "Mariah Carey",
+          "rankDiff": "-67",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 38,
+          "peakRank": 7,
+          "appearancesOnChart": 176,
+          "consecutiveAppearancesOnChart": 12,
+          "entryStatus": "MOVED_DOWN"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "JP": {
+      "entries": [
+        {
+          "rank": 126,
           "name": "Mariah Carey",
           "rankDiff": "+6",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 142,
-          "peakRank": 10,
-          "appearancesOnChart": 1132,
-          "consecutiveAppearancesOnChart": 23,
+          "previousRank": 132,
+          "peakRank": 13,
+          "appearancesOnChart": 270,
+          "consecutiveAppearancesOnChart": 21,
           "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
+    },
+    "LV": {
+      "entries": [
+        {
+          "rank": 89,
+          "name": "Mariah Carey",
+          "rankDiff": "+11",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 100,
+          "peakRank": 5,
+          "appearancesOnChart": 206,
+          "consecutiveAppearancesOnChart": 15,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "LT": {
+      "entries": [
+        {
+          "rank": 70,
+          "name": "Mariah Carey",
+          "rankDiff": "-6",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 64,
+          "peakRank": 4,
+          "appearancesOnChart": 223,
+          "consecutiveAppearancesOnChart": 19,
+          "entryStatus": "MOVED_DOWN"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "LU": {
+      "entries": [
+        {
+          "rank": 35,
+          "name": "Mariah Carey",
+          "rankDiff": "+3",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 38,
+          "peakRank": 2,
+          "appearancesOnChart": 176,
+          "consecutiveAppearancesOnChart": 14,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "MY": {
+      "entries": [
+        {
+          "rank": 138,
+          "name": "Mariah Carey",
+          "rankDiff": "-2",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 136,
+          "peakRank": 10,
+          "appearancesOnChart": 1133,
+          "consecutiveAppearancesOnChart": 24,
+          "entryStatus": "MOVED_DOWN"
+        }
+      ],
+      "updatedDate": "2026-12-09"
     },
     "NL": {
+      "entries": [
+        {
+          "rank": 24,
+          "name": "Mariah Carey",
+          "rankDiff": "+7",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 31,
+          "peakRank": 2,
+          "appearancesOnChart": 332,
+          "consecutiveAppearancesOnChart": 39,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "NZ": {
       "entries": [
         {
           "rank": 31,
@@ -402,318 +419,284 @@
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
           "previousRank": 33,
           "peakRank": 2,
-          "appearancesOnChart": 331,
-          "consecutiveAppearancesOnChart": 38,
+          "appearancesOnChart": 1876,
+          "consecutiveAppearancesOnChart": 1876,
           "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
-    },
-    "NZ": {
-      "entries": [
-        {
-          "rank": 33,
-          "name": "Mariah Carey",
-          "rankDiff": "+3",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 36,
-          "peakRank": 2,
-          "appearancesOnChart": 1875,
-          "consecutiveAppearancesOnChart": 1875,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "NO": {
       "entries": [
         {
-          "rank": 33,
+          "rank": 31,
           "name": "Mariah Carey",
-          "rankDiff": "+3",
+          "rankDiff": "+2",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 36,
+          "previousRank": 33,
           "peakRank": 4,
-          "appearancesOnChart": 322,
-          "consecutiveAppearancesOnChart": 38,
+          "appearancesOnChart": 323,
+          "consecutiveAppearancesOnChart": 39,
           "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "PA": {
       "entries": [
         {
-          "rank": 167,
+          "rank": 161,
           "name": "Mariah Carey",
-          "rankDiff": "-12",
+          "rankDiff": "+6",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 155,
+          "previousRank": 167,
           "peakRank": 41,
-          "appearancesOnChart": 141,
-          "consecutiveAppearancesOnChart": 10,
-          "entryStatus": "MOVED_DOWN"
+          "appearancesOnChart": 142,
+          "consecutiveAppearancesOnChart": 11,
+          "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "PH": {
       "entries": [
         {
-          "rank": 63,
-          "name": "Mariah Carey",
-          "rankDiff": "-1",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 62,
-          "peakRank": 5,
-          "appearancesOnChart": 1875,
-          "consecutiveAppearancesOnChart": 1875,
-          "entryStatus": "MOVED_DOWN"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "PL": {
-      "entries": [
-        {
-          "rank": 89,
-          "name": "Mariah Carey",
-          "rankDiff": "-4",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 85,
-          "peakRank": 4,
-          "appearancesOnChart": 201,
-          "consecutiveAppearancesOnChart": 12,
-          "entryStatus": "MOVED_DOWN"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "PT": {
-      "entries": [
-        {
-          "rank": 53,
-          "name": "Mariah Carey",
-          "rankDiff": "+30",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 83,
-          "peakRank": 2,
-          "appearancesOnChart": 215,
-          "consecutiveAppearancesOnChart": 21,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "RO": {
-      "entries": [
-        {
-          "rank": 123,
-          "name": "Mariah Carey",
-          "rankDiff": "-7",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 116,
-          "peakRank": 15,
-          "appearancesOnChart": 220,
-          "consecutiveAppearancesOnChart": 18,
-          "entryStatus": "MOVED_DOWN"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "SG": {
-      "entries": [
-        {
-          "rank": 81,
-          "name": "Mariah Carey",
-          "rankDiff": "-3",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 78,
-          "peakRank": 7,
-          "appearancesOnChart": 1277,
-          "consecutiveAppearancesOnChart": 49,
-          "entryStatus": "MOVED_DOWN"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "SK": {
-      "entries": [
-        {
-          "rank": 66,
-          "name": "Mariah Carey",
-          "rankDiff": "+5",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 71,
-          "peakRank": 3,
-          "appearancesOnChart": 234,
-          "consecutiveAppearancesOnChart": 18,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "ZA": {
-      "entries": [
-        {
-          "rank": 58,
-          "name": "Mariah Carey",
-          "rankDiff": "+1",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 59,
-          "peakRank": 5,
-          "appearancesOnChart": 1875,
-          "consecutiveAppearancesOnChart": 1875,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "KR": {
-      "entries": [
-        {
-          "rank": 115,
-          "name": "Mariah Carey",
-          "rankDiff": "",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 115,
-          "peakRank": 5,
-          "appearancesOnChart": 269,
-          "consecutiveAppearancesOnChart": 20,
-          "entryStatus": "NO_CHANGE"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "ES": {
-      "entries": [
-        {
-          "rank": 134,
-          "name": "Mariah Carey",
-          "rankDiff": "+18",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 152,
-          "peakRank": 16,
-          "appearancesOnChart": 139,
-          "consecutiveAppearancesOnChart": 4,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "SE": {
-      "entries": [
-        {
-          "rank": 39,
-          "name": "Mariah Carey",
-          "rankDiff": "+5",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 44,
-          "peakRank": 4,
-          "appearancesOnChart": 287,
-          "consecutiveAppearancesOnChart": 32,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "CH": {
-      "entries": [
-        {
-          "rank": 34,
-          "name": "Mariah Carey",
-          "rankDiff": "+1",
-          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
-          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 35,
-          "peakRank": 2,
-          "appearancesOnChart": 282,
-          "consecutiveAppearancesOnChart": 36,
-          "entryStatus": "MOVED_UP"
-        }
-      ],
-      "updatedDate": "2026-12-08"
-    },
-    "AE": {
-      "entries": [
-        {
-          "rank": 62,
+          "rank": 60,
           "name": "Mariah Carey",
           "rankDiff": "+3",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 65,
-          "peakRank": 4,
-          "appearancesOnChart": 1846,
-          "consecutiveAppearancesOnChart": 170,
+          "previousRank": 63,
+          "peakRank": 5,
+          "appearancesOnChart": 1876,
+          "consecutiveAppearancesOnChart": 1876,
           "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
+    },
+    "PL": {
+      "entries": [
+        {
+          "rank": 87,
+          "name": "Mariah Carey",
+          "rankDiff": "+2",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 89,
+          "peakRank": 4,
+          "appearancesOnChart": 202,
+          "consecutiveAppearancesOnChart": 13,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "PT": {
+      "entries": [
+        {
+          "rank": 84,
+          "name": "Mariah Carey",
+          "rankDiff": "-31",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 53,
+          "peakRank": 2,
+          "appearancesOnChart": 216,
+          "consecutiveAppearancesOnChart": 22,
+          "entryStatus": "MOVED_DOWN"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "RO": {
+      "entries": [
+        {
+          "rank": 124,
+          "name": "Mariah Carey",
+          "rankDiff": "-1",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 123,
+          "peakRank": 15,
+          "appearancesOnChart": 221,
+          "consecutiveAppearancesOnChart": 19,
+          "entryStatus": "MOVED_DOWN"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "SG": {
+      "entries": [
+        {
+          "rank": 73,
+          "name": "Mariah Carey",
+          "rankDiff": "+8",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 81,
+          "peakRank": 7,
+          "appearancesOnChart": 1278,
+          "consecutiveAppearancesOnChart": 50,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "SK": {
+      "entries": [
+        {
+          "rank": 68,
+          "name": "Mariah Carey",
+          "rankDiff": "-2",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 66,
+          "peakRank": 3,
+          "appearancesOnChart": 235,
+          "consecutiveAppearancesOnChart": 19,
+          "entryStatus": "MOVED_DOWN"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "ZA": {
+      "entries": [
+        {
+          "rank": 60,
+          "name": "Mariah Carey",
+          "rankDiff": "-2",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 58,
+          "peakRank": 5,
+          "appearancesOnChart": 1876,
+          "consecutiveAppearancesOnChart": 1876,
+          "entryStatus": "MOVED_DOWN"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "KR": {
+      "entries": [
+        {
+          "rank": 113,
+          "name": "Mariah Carey",
+          "rankDiff": "+2",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 115,
+          "peakRank": 5,
+          "appearancesOnChart": 270,
+          "consecutiveAppearancesOnChart": 21,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "SE": {
+      "entries": [
+        {
+          "rank": 31,
+          "name": "Mariah Carey",
+          "rankDiff": "+8",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 39,
+          "peakRank": 4,
+          "appearancesOnChart": 288,
+          "consecutiveAppearancesOnChart": 33,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "CH": {
+      "entries": [
+        {
+          "rank": 26,
+          "name": "Mariah Carey",
+          "rankDiff": "+8",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 34,
+          "peakRank": 2,
+          "appearancesOnChart": 283,
+          "consecutiveAppearancesOnChart": 37,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
+    },
+    "AE": {
+      "entries": [
+        {
+          "rank": 55,
+          "name": "Mariah Carey",
+          "rankDiff": "+7",
+          "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
+          "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
+          "previousRank": 62,
+          "peakRank": 4,
+          "appearancesOnChart": 1847,
+          "consecutiveAppearancesOnChart": 171,
+          "entryStatus": "MOVED_UP"
+        }
+      ],
+      "updatedDate": "2026-12-09"
     },
     "UA": {
       "entries": [
         {
-          "rank": 144,
+          "rank": 145,
           "name": "Mariah Carey",
-          "rankDiff": "+10",
+          "rankDiff": "-1",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 154,
+          "previousRank": 144,
           "peakRank": 13,
-          "appearancesOnChart": 59,
-          "consecutiveAppearancesOnChart": 5,
-          "entryStatus": "MOVED_UP"
+          "appearancesOnChart": 60,
+          "consecutiveAppearancesOnChart": 6,
+          "entryStatus": "MOVED_DOWN"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "GB": {
       "entries": [
         {
-          "rank": 30,
+          "rank": 27,
           "name": "Mariah Carey",
-          "rankDiff": "",
+          "rankDiff": "+3",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
           "previousRank": 30,
           "peakRank": 2,
-          "appearancesOnChart": 559,
-          "consecutiveAppearancesOnChart": 49,
-          "entryStatus": "NO_CHANGE"
+          "appearancesOnChart": 560,
+          "consecutiveAppearancesOnChart": 50,
+          "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     },
     "US": {
       "entries": [
         {
-          "rank": 47,
+          "rank": 46,
           "name": "Mariah Carey",
-          "rankDiff": "-3",
+          "rankDiff": "+1",
           "uri": "spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ",
           "imageUri": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-          "previousRank": 44,
+          "previousRank": 47,
           "peakRank": 7,
-          "appearancesOnChart": 346,
-          "consecutiveAppearancesOnChart": 38,
-          "entryStatus": "MOVED_DOWN"
+          "appearancesOnChart": 347,
+          "consecutiveAppearancesOnChart": 39,
+          "entryStatus": "MOVED_UP"
         }
       ],
-      "updatedDate": "2026-12-08"
+      "updatedDate": "2026-12-09"
     }
   }
 }
