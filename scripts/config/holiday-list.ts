@@ -1,4 +1,5 @@
 export const SELECTED_HOLIDAY_ALBUMS = [
+  'spotify:album:5hzS5QSUJe2kGT7vkC4TF9', // Mariah Carey: Christmas Favorites
   'spotify:album:2qWK06qVaxSOygIY9RBQ3W', // When Christmas Comes
   'spotify:album:3GuMPsQbqKTv8aCSNVFxBF', // Auld Lang Syne (The New Year's Anthem) The Remixes
   'spotify:album:2a5mf1uy3zxPzpMDvS9v85', // All I Want For Christmas Is You (Mariah's New Dance Mixes 2009)
