@@ -64,6 +64,14 @@ describe('Tracks', () => {
     expect(component.list()).toEqual([holidayTrack]);
   });
 
+  it('normalizes category query parameter values', () => {
+    expect(component.normalizeCategory('L')).toBe('L');
+    expect(component.normalizeCategory('holiday')).toBe('H');
+    expect(component.normalizeCategory('featured streams')).toBe('F');
+    expect(component.normalizeCategory('videos')).toBe('V');
+    expect(component.normalizeCategory('unknown')).toBeNull();
+  });
+
   it('should recognize all-time and year records for the latest update day', () => {
     expect(component.hasRecord('track-1', 'allTime')).toBe(true);
     expect(component.hasRecord('track-1', 'ytd')).toBe(true);

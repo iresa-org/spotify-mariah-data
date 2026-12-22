@@ -1,4 +1,5 @@
 import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { DailyDataApi, HistoricDataApi } from 'ui-shared';
 import { of } from 'rxjs';
 import { Overview } from './overview';
@@ -34,6 +35,7 @@ describe('Overview', () => {
       providers: [
         { provide: DailyDataApi, useValue: dailyDataApi },
         { provide: HistoricDataApi, useValue: historicDataApi },
+        provideRouter([]),
       ],
     });
     component = TestBed.createComponent(Overview).componentInstance;

@@ -70,7 +70,22 @@
   background: theme.$theme-surface;
   border: 1px solid theme.$theme-border;
   border-radius: 14px;
+  color: inherit;
   padding: 14px 16px;
+  text-decoration: none;
+  transition: border-color 150ms ease, transform 150ms ease, box-shadow 150ms ease;
+
+  &:hover,
+  &:focus-visible {
+    border-color: theme.$theme-accent;
+    box-shadow: 0 8px 24px color-mix(in srgb, theme.$theme-accent 12%, transparent);
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 3px solid color-mix(in srgb, theme.$theme-accent 35%, transparent);
+    outline-offset: 2px;
+  }
 }
 
 .kpi-card__label {

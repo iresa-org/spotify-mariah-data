@@ -2,6 +2,7 @@ import { afterNextRender, Component, computed, ElementRef, inject, OnDestroy, On
 import { Color, NgxChartsModule, ScaleType } from '@swimlane/ngx-charts';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faArrowDown, faArrowUp, faMinus } from '@fortawesome/free-solid-svg-icons';
+import { RouterLink } from '@angular/router';
 import { DailyDataApi, formatCompact, FormatCompactPipe, FormatSignedCompactPipe, HistoricDataApi, NumberWithSignPipe, PercentWithSignPipe } from 'ui-shared';
 
 interface ChartItem {
@@ -22,7 +23,7 @@ const MONTH_NAMES: Record<string, string> = {
 
 @Component({
   selector: 'lib-overview',
-  imports: [NgxChartsModule, FormatCompactPipe, FormatSignedCompactPipe, PercentWithSignPipe, NumberWithSignPipe, FontAwesomeModule],
+  imports: [NgxChartsModule, FormatCompactPipe, FormatSignedCompactPipe, PercentWithSignPipe, NumberWithSignPipe, FontAwesomeModule, RouterLink],
   templateUrl: './overview.html',
   styleUrl: './overview.scss',
 })

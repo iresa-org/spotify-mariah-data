@@ -21,7 +21,8 @@
 
   @if (playCounts(); as counts) {
   <section class="kpis" aria-label="Key performance indicators">
-    <article class="kpi-card">
+    <a class="kpi-card" [routerLink]="['/tracks']" [queryParams]="{ category: 'T' }"
+      [attr.aria-label]="'View all tracks'">
       <p class="kpi-card__label">Total Streams</p>
       <p class="kpi-card__value">{{ counts['total'].count | formatCompact}}</p>
       <p class="kpi-card__delta" [class.kpi-card__delta--positive]="+counts['total'].change >= 0"
@@ -32,9 +33,10 @@
         [class.kpi-card__delta--negative]="+counts['total'].percentChange < 0">
         {{ counts['total'].percentChange | percentWithSign }}
       </p>
-    </article>
+    </a>
 
-    <article class="kpi-card">
+    <a class="kpi-card" [routerLink]="['/tracks']" [queryParams]="{ category: 'L' }"
+      [attr.aria-label]="'View lead tracks'">
       <p class="kpi-card__label">Lead Streams</p>
       <p class="kpi-card__value">{{ counts['lead'].count | formatCompact }}</p>
       <p class="kpi-card__delta" [class.kpi-card__delta--positive]="+counts['lead'].change >= 0"
@@ -45,9 +47,10 @@
         [class.kpi-card__delta--negative]="+counts['lead'].percentChange < 0">
         {{ counts['lead'].percentChange | percentWithSign }}
       </p>
-    </article>
+    </a>
 
-    <article class="kpi-card">
+    <a class="kpi-card" [routerLink]="['/tracks']" [queryParams]="{ category: 'S' }"
+      [attr.aria-label]="'View solo tracks'">
       <p class="kpi-card__label">Solo Streams</p>
       <p class="kpi-card__value">{{ counts['solo'].count | formatCompact }}</p>
       <p class="kpi-card__delta" [class.kpi-card__delta--positive]="+counts['solo'].change >= 0"
@@ -58,9 +61,10 @@
         [class.kpi-card__delta--negative]="+counts['solo'].percentChange < 0">
         {{ counts['solo'].percentChange | percentWithSign }}
       </p>
-    </article>
+    </a>
 
-    <article class="kpi-card">
+    <a class="kpi-card" [routerLink]="['/tracks']" [queryParams]="{ category: 'F' }"
+      [attr.aria-label]="'View featured tracks'">
       <p class="kpi-card__label">Featured Streams</p>
       <p class="kpi-card__value">{{ counts['featured'].count | formatCompact }}</p>
       <p class="kpi-card__delta" [class.kpi-card__delta--positive]="+counts['featured'].change >= 0"
@@ -71,9 +75,10 @@
         [class.kpi-card__delta--negative]="+counts['featured'].percentChange < 0">
         {{ counts['featured'].percentChange | percentWithSign }}
       </p>
-    </article>
+    </a>
 
-    <article class="kpi-card">
+    <a class="kpi-card" [routerLink]="['/tracks']" [queryParams]="{ category: 'H' }"
+      [attr.aria-label]="'View holiday tracks'">
       <p class="kpi-card__label">Holiday</p>
       <p class="kpi-card__value">{{ counts['holiday'].count | formatCompact }}</p>
       <p class="kpi-card__delta" [class.kpi-card__delta--positive]="+counts['holiday'].change >= 0"
@@ -84,9 +89,10 @@
         [class.kpi-card__delta--negative]="+counts['holiday'].percentChange < 0">
         {{ counts['holiday'].percentChange | percentWithSign }}
       </p>
-    </article>
+    </a>
 
-    <article class="kpi-card">
+    <a class="kpi-card" [routerLink]="['/tracks']" [queryParams]="{ category: 'V' }"
+      [attr.aria-label]="'View video tracks'">
       <p class="kpi-card__label">Video Streams</p>
       <p class="kpi-card__value">{{ counts['videos'].count | formatCompact }}</p>
       <p class="kpi-card__delta" [class.kpi-card__delta--positive]="+counts['videos'].change >= 0"
@@ -97,7 +103,7 @@
         [class.kpi-card__delta--negative]="+counts['videos'].percentChange < 0">
         {{ counts['videos'].percentChange | percentWithSign }}
       </p>
-    </article>
+    </a>
   </section>
   }
 

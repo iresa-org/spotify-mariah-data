@@ -2,6 +2,7 @@ import { DecimalPipe, DOCUMENT, NgOptimizedImage } from '@angular/common';
 import { BreakpointObserver } from '@angular/cdk/layout';
 import { Component, computed, DestroyRef, effect, ElementRef, inject, OnInit, signal, viewChild } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
+import { ActivatedRoute } from '@angular/router';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { IconDefinition } from '@fortawesome/fontawesome-svg-core';
 import { faBirthdayCake, faSortDown, faSortUp } from '@fortawesome/free-solid-svg-icons';
@@ -52,6 +53,7 @@ export class Tracks implements OnInit {
   private readonly destroyRef = inject(DestroyRef);
   private readonly elementRef = inject(ElementRef<HTMLElement>);
   private readonly dialog = inject(Dialog);
+  private readonly route = inject(ActivatedRoute);
   private readonly masterDetail = viewChild.required('masterDetail', {
     read: ElementRef<HTMLElement>,
   });
@@ -115,6 +117,14 @@ export class Tracks implements OnInit {
   }
 
   ngOnInit(): void {
+    this.route.queryParamMap.subscribe(params => {
+      const category = params.get('category') ?? params.get('filter');
+      const normalizedCategory = this.normalizeCategory(category);
+      if (normalizedCategory) {
+        this.activeFilter.set(normalizedCategory);
+      }
+    });
+
     this.document.defaultView?.addEventListener('scroll', this.updateScrollTopVisibility, { capture: true });
     this.destroyRef.onDestroy(() => {
       this.document.defaultView?.removeEventListener('scroll', this.updateScrollTopVisibility, { capture: true });
@@ -247,6 +257,19 @@ export class Tracks implements OnInit {
       container.scrollTo({ top: 0, behavior: 'smooth' });
     }
     this.document.defaultView?.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  normalizeCategory(category: string | null): FilterType | null {
+    if (!category) return null;
+
+    const normalized = category.trim().toLowerCase();
+    if (['t', 'all', 'all tracks'].includes(normalized)) return 'T';
+    if (['l', 'lead', 'lead tracks', 'lead streams'].includes(normalized)) return 'L';
+    if (['s', 'solo', 'solo tracks', 'solo streams'].includes(normalized)) return 'S';
+    if (['f', 'featured', 'featured tracks', 'featured streams'].includes(normalized)) return 'F';
+    if (['h', 'holiday', 'holiday tracks'].includes(normalized)) return 'H';
+    if (['v', 'video', 'videos', 'video tracks', 'video streams'].includes(normalized)) return 'V';
+    return null;
   }
 
   private scrollMasterDetailToTop(): void {
