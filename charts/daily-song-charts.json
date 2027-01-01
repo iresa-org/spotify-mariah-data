@@ -1,168 +1,7 @@
 {
-  "updatedDate": "2026-12-30",
+  "updatedDate": "2026-12-31",
   "countries": {
     "global": {
-      "entries": [
-        {
-          "rank": 145,
-          "name": "All I Want for Christmas Is You",
-          "artists": [
-            "Mariah Carey"
-          ],
-          "streams": 1272289,
-          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-54",
-          "previousRank": 91,
-          "peakRank": 1,
-          "appearancesOnChart": 591,
-          "consecutiveAppearancesOnChart": 60,
-          "entryStatus": "MOVED_DOWN",
-          "peakDate": "2017-12-23",
-          "entryRank": 177,
-          "entryDate": "2017-11-11"
-        }
-      ],
-      "updatedDate": "2026-12-30"
-    },
-    "BY": {
-      "entries": [
-        {
-          "rank": 47,
-          "name": "All I Want for Christmas Is You",
-          "artists": [
-            "Mariah Carey"
-          ],
-          "streams": 2749,
-          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "+51",
-          "previousRank": 98,
-          "peakRank": 3,
-          "appearancesOnChart": 121,
-          "consecutiveAppearancesOnChart": 23,
-          "entryStatus": "MOVED_UP",
-          "peakDate": "2023-12-31",
-          "entryRank": 144,
-          "entryDate": "2022-11-17"
-        }
-      ],
-      "updatedDate": "2026-12-30"
-    },
-    "BE": {
-      "entries": [
-        {
-          "rank": 32,
-          "name": "All I Want for Christmas Is You",
-          "artists": [
-            "Mariah Carey"
-          ],
-          "streams": 21434,
-          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-12",
-          "previousRank": 20,
-          "peakRank": 1,
-          "appearancesOnChart": 603,
-          "consecutiveAppearancesOnChart": 60,
-          "entryStatus": "MOVED_DOWN",
-          "peakDate": "2017-12-09",
-          "entryRank": 109,
-          "entryDate": "2017-01-01"
-        }
-      ],
-      "updatedDate": "2026-12-30"
-    },
-    "CA": {
-      "entries": [
-        {
-          "rank": 116,
-          "name": "All I Want for Christmas Is You",
-          "artists": [
-            "Mariah Carey"
-          ],
-          "streams": 45539,
-          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-64",
-          "previousRank": 52,
-          "peakRank": 1,
-          "appearancesOnChart": 590,
-          "consecutiveAppearancesOnChart": 60,
-          "entryStatus": "MOVED_DOWN",
-          "peakDate": "2017-12-24",
-          "entryRank": 192,
-          "entryDate": "2017-11-02"
-        }
-      ],
-      "updatedDate": "2026-12-30"
-    },
-    "EE": {
-      "entries": [
-        {
-          "rank": 181,
-          "name": "All I Want for Christmas Is You",
-          "artists": [
-            "Mariah Carey"
-          ],
-          "streams": 1111,
-          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-62",
-          "previousRank": 119,
-          "peakRank": 1,
-          "appearancesOnChart": 486,
-          "consecutiveAppearancesOnChart": 60,
-          "entryStatus": "MOVED_DOWN",
-          "peakDate": "2017-12-23",
-          "entryRank": 36,
-          "entryDate": "2017-11-28"
-        }
-      ],
-      "updatedDate": "2026-12-30"
-    },
-    "GR": {
-      "entries": [
-        {
-          "rank": 115,
-          "name": "All I Want for Christmas Is You",
-          "artists": [
-            "Mariah Carey"
-          ],
-          "streams": 15195,
-          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "",
-          "previousRank": 115,
-          "peakRank": 1,
-          "appearancesOnChart": 497,
-          "consecutiveAppearancesOnChart": 48,
-          "entryStatus": "NO_CHANGE",
-          "peakDate": "2017-12-24",
-          "entryRank": 71,
-          "entryDate": "2017-11-18"
-        }
-      ],
-      "updatedDate": "2026-12-30"
-    },
-    "IS": {
-      "entries": [
-        {
-          "rank": 86,
-          "name": "All I Want for Christmas Is You",
-          "artists": [
-            "Mariah Carey"
-          ],
-          "streams": 1041,
-          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-35",
-          "previousRank": 51,
-          "peakRank": 1,
-          "appearancesOnChart": 607,
-          "consecutiveAppearancesOnChart": 60,
-          "entryStatus": "MOVED_DOWN",
-          "peakDate": "2020-11-29",
-          "entryRank": 84,
-          "entryDate": "2017-11-01"
-        }
-      ],
-      "updatedDate": "2026-12-30"
-    },
-    "IE": {
       "entries": [
         {
           "rank": 71,
@@ -170,45 +9,201 @@
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 12257,
+          "streams": 1879986,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-33",
-          "previousRank": 38,
+          "rankDiff": "+74",
+          "previousRank": 145,
           "peakRank": 1,
-          "appearancesOnChart": 608,
-          "consecutiveAppearancesOnChart": 60,
-          "entryStatus": "MOVED_DOWN",
-          "peakDate": "2017-12-08",
-          "entryRank": 112,
-          "entryDate": "2017-11-01"
+          "appearancesOnChart": 592,
+          "consecutiveAppearancesOnChart": 61,
+          "entryStatus": "MOVED_UP",
+          "peakDate": "2017-12-23",
+          "entryRank": 177,
+          "entryDate": "2017-11-11"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
-    "IT": {
+    "BY": {
       "entries": [
         {
-          "rank": 103,
+          "rank": 4,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 54615,
+          "streams": 10302,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-28",
-          "previousRank": 75,
-          "peakRank": 1,
-          "appearancesOnChart": 418,
-          "consecutiveAppearancesOnChart": 47,
-          "entryStatus": "MOVED_DOWN",
-          "peakDate": "2017-12-24",
-          "entryRank": 128,
-          "entryDate": "2017-11-25"
+          "rankDiff": "+43",
+          "previousRank": 47,
+          "peakRank": 3,
+          "appearancesOnChart": 122,
+          "consecutiveAppearancesOnChart": 24,
+          "entryStatus": "MOVED_UP",
+          "peakDate": "2023-12-31",
+          "entryRank": 144,
+          "entryDate": "2022-11-17"
+        },
+        {
+          "rank": 172,
+          "name": "Christmas (Baby Please Come Home)",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 1731,
+          "uri": "spotify:track:3PIDciSFdrQxSQSihim3hN",
+          "rankDiff": "",
+          "previousRank": -1,
+          "peakRank": 34,
+          "appearancesOnChart": 5,
+          "consecutiveAppearancesOnChart": 1,
+          "entryStatus": "RE_ENTRY",
+          "peakDate": "2025-12-31",
+          "entryRank": 123,
+          "entryDate": "2022-12-31"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
-    "KZ": {
+    "BE": {
+      "entries": [
+        {
+          "rank": 21,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 36597,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "+11",
+          "previousRank": 32,
+          "peakRank": 1,
+          "appearancesOnChart": 604,
+          "consecutiveAppearancesOnChart": 61,
+          "entryStatus": "MOVED_UP",
+          "peakDate": "2017-12-09",
+          "entryRank": 109,
+          "entryDate": "2017-01-01"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "BG": {
+      "entries": [
+        {
+          "rank": 176,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 3114,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "",
+          "previousRank": -1,
+          "peakRank": 1,
+          "appearancesOnChart": 397,
+          "consecutiveAppearancesOnChart": 1,
+          "entryStatus": "RE_ENTRY",
+          "peakDate": "2017-12-24",
+          "entryRank": 18,
+          "entryDate": "2017-11-28"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "CA": {
+      "entries": [
+        {
+          "rank": 177,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 43489,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "-61",
+          "previousRank": 116,
+          "peakRank": 1,
+          "appearancesOnChart": 591,
+          "consecutiveAppearancesOnChart": 61,
+          "entryStatus": "MOVED_DOWN",
+          "peakDate": "2017-12-24",
+          "entryRank": 192,
+          "entryDate": "2017-11-02"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "CZ": {
+      "entries": [
+        {
+          "rank": 169,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 12258,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "",
+          "previousRank": -1,
+          "peakRank": 1,
+          "appearancesOnChart": 526,
+          "consecutiveAppearancesOnChart": 1,
+          "entryStatus": "RE_ENTRY",
+          "peakDate": "2017-12-02",
+          "entryRank": 120,
+          "entryDate": "2017-11-09"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "EE": {
+      "entries": [
+        {
+          "rank": 24,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 2776,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "+157",
+          "previousRank": 181,
+          "peakRank": 1,
+          "appearancesOnChart": 487,
+          "consecutiveAppearancesOnChart": 61,
+          "entryStatus": "MOVED_UP",
+          "peakDate": "2017-12-23",
+          "entryRank": 36,
+          "entryDate": "2017-11-28"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "GR": {
+      "entries": [
+        {
+          "rank": 36,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 28594,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "+79",
+          "previousRank": 115,
+          "peakRank": 1,
+          "appearancesOnChart": 498,
+          "consecutiveAppearancesOnChart": 49,
+          "entryStatus": "MOVED_UP",
+          "peakDate": "2017-12-24",
+          "entryRank": 71,
+          "entryDate": "2017-11-18"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "IS": {
       "entries": [
         {
           "rank": 51,
@@ -216,296 +211,452 @@
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 8522,
+          "streams": 2058,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "+86",
-          "previousRank": 137,
+          "rankDiff": "+35",
+          "previousRank": 86,
+          "peakRank": 1,
+          "appearancesOnChart": 608,
+          "consecutiveAppearancesOnChart": 61,
+          "entryStatus": "MOVED_UP",
+          "peakDate": "2020-11-29",
+          "entryRank": 84,
+          "entryDate": "2017-11-01"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "IE": {
+      "entries": [
+        {
+          "rank": 85,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 13172,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "-14",
+          "previousRank": 71,
+          "peakRank": 1,
+          "appearancesOnChart": 609,
+          "consecutiveAppearancesOnChart": 61,
+          "entryStatus": "MOVED_DOWN",
+          "peakDate": "2017-12-08",
+          "entryRank": 112,
+          "entryDate": "2017-11-01"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "IL": {
+      "entries": [
+        {
+          "rank": 159,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 10639,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "",
+          "previousRank": -1,
+          "peakRank": 49,
+          "appearancesOnChart": 27,
+          "consecutiveAppearancesOnChart": 1,
+          "entryStatus": "RE_ENTRY",
+          "peakDate": "2022-12-24",
+          "entryRank": 110,
+          "entryDate": "2018-12-24"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "IT": {
+      "entries": [
+        {
+          "rank": 42,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 85985,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "+61",
+          "previousRank": 103,
+          "peakRank": 1,
+          "appearancesOnChart": 419,
+          "consecutiveAppearancesOnChart": 48,
+          "entryStatus": "MOVED_UP",
+          "peakDate": "2017-12-24",
+          "entryRank": 128,
+          "entryDate": "2017-11-25"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "KZ": {
+      "entries": [
+        {
+          "rank": 3,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 27295,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "+48",
+          "previousRank": 51,
           "peakRank": 2,
-          "appearancesOnChart": 110,
-          "consecutiveAppearancesOnChart": 7,
+          "appearancesOnChart": 111,
+          "consecutiveAppearancesOnChart": 8,
           "entryStatus": "MOVED_UP",
           "peakDate": "2023-12-31",
           "entryRank": 154,
           "entryDate": "2022-12-09"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
     "LV": {
       "entries": [
         {
-          "rank": 23,
+          "rank": 2,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 2501,
+          "streams": 6642,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "+16",
-          "previousRank": 39,
+          "rankDiff": "+21",
+          "previousRank": 23,
           "peakRank": 1,
-          "appearancesOnChart": 473,
-          "consecutiveAppearancesOnChart": 54,
+          "appearancesOnChart": 474,
+          "consecutiveAppearancesOnChart": 55,
           "entryStatus": "MOVED_UP",
           "peakDate": "2017-12-23",
           "entryRank": 30,
           "entryDate": "2017-11-28"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
     "LT": {
       "entries": [
         {
-          "rank": 132,
+          "rank": 45,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 2210,
+          "streams": 4793,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-39",
-          "previousRank": 93,
+          "rankDiff": "+87",
+          "previousRank": 132,
           "peakRank": 1,
-          "appearancesOnChart": 493,
-          "consecutiveAppearancesOnChart": 60,
-          "entryStatus": "MOVED_DOWN",
+          "appearancesOnChart": 494,
+          "consecutiveAppearancesOnChart": 61,
+          "entryStatus": "MOVED_UP",
           "peakDate": "2017-12-16",
           "entryRank": 22,
           "entryDate": "2017-11-28"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
-    "NL": {
+    "LU": {
       "entries": [
         {
-          "rank": 96,
+          "rank": 64,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 30975,
+          "streams": 1188,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-39",
-          "previousRank": 57,
+          "rankDiff": "",
+          "previousRank": -1,
           "peakRank": 1,
-          "appearancesOnChart": 630,
-          "consecutiveAppearancesOnChart": 61,
+          "appearancesOnChart": 426,
+          "consecutiveAppearancesOnChart": 1,
+          "entryStatus": "RE_ENTRY",
+          "peakDate": "2017-12-10",
+          "entryRank": 15,
+          "entryDate": "2017-11-30"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "NL": {
+      "entries": [
+        {
+          "rank": 137,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 37693,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "-41",
+          "previousRank": 96,
+          "peakRank": 1,
+          "appearancesOnChart": 631,
+          "consecutiveAppearancesOnChart": 62,
           "entryStatus": "MOVED_DOWN",
           "peakDate": "2017-12-10",
           "entryRank": 193,
           "entryDate": "2017-11-02"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
     "NO": {
       "entries": [
         {
-          "rank": 37,
+          "rank": 31,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 17896,
+          "streams": 29836,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-14",
-          "previousRank": 23,
+          "rankDiff": "+6",
+          "previousRank": 37,
           "peakRank": 1,
-          "appearancesOnChart": 630,
-          "consecutiveAppearancesOnChart": 60,
-          "entryStatus": "MOVED_DOWN",
+          "appearancesOnChart": 631,
+          "consecutiveAppearancesOnChart": 61,
+          "entryStatus": "MOVED_UP",
           "peakDate": "2017-12-02",
           "entryRank": 166,
           "entryDate": "2017-01-01"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
-    "SK": {
+    "PH": {
       "entries": [
         {
-          "rank": 127,
+          "rank": 131,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 4674,
+          "streams": 169199,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-36",
-          "previousRank": 91,
+          "rankDiff": "",
+          "previousRank": -1,
           "peakRank": 1,
-          "appearancesOnChart": 537,
-          "consecutiveAppearancesOnChart": 55,
-          "entryStatus": "MOVED_DOWN",
+          "appearancesOnChart": 386,
+          "consecutiveAppearancesOnChart": 1,
+          "entryStatus": "RE_ENTRY",
+          "peakDate": "2019-12-24",
+          "entryRank": 167,
+          "entryDate": "2017-11-26"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "SK": {
+      "entries": [
+        {
+          "rank": 78,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 6331,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "+49",
+          "previousRank": 127,
+          "peakRank": 1,
+          "appearancesOnChart": 538,
+          "consecutiveAppearancesOnChart": 56,
+          "entryStatus": "MOVED_UP",
           "peakDate": "2017-12-03",
           "entryRank": 43,
           "entryDate": "2017-11-25"
         }
       ],
-      "updatedDate": "2026-12-30"
-    },
-    "ZA": {
-      "entries": [
-        {
-          "rank": 107,
-          "name": "We Belong Together",
-          "artists": [
-            "Mariah Carey"
-          ],
-          "streams": 22471,
-          "uri": "spotify:track:4EI8VuxUuIHKfafU72emqz",
-          "rankDiff": "+1",
-          "previousRank": 108,
-          "peakRank": 20,
-          "appearancesOnChart": 1783,
-          "consecutiveAppearancesOnChart": 5,
-          "entryStatus": "MOVED_UP",
-          "peakDate": "2024-08-18",
-          "entryRank": 190,
-          "entryDate": "2020-05-17"
-        }
-      ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
     "KR": {
       "entries": [
         {
-          "rank": 57,
+          "rank": 55,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 21963,
+          "streams": 24257,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-8",
-          "previousRank": 49,
+          "rankDiff": "+2",
+          "previousRank": 57,
           "peakRank": 1,
-          "appearancesOnChart": 347,
-          "consecutiveAppearancesOnChart": 55,
-          "entryStatus": "MOVED_DOWN",
+          "appearancesOnChart": 348,
+          "consecutiveAppearancesOnChart": 56,
+          "entryStatus": "MOVED_UP",
           "peakDate": "2021-12-24",
           "entryRank": 158,
           "entryDate": "2021-11-02"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
     "ES": {
       "entries": [
         {
-          "rank": 124,
+          "rank": 33,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 71307,
+          "streams": 166513,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-23",
-          "previousRank": 101,
+          "rankDiff": "+91",
+          "previousRank": 124,
           "peakRank": 1,
-          "appearancesOnChart": 382,
-          "consecutiveAppearancesOnChart": 35,
-          "entryStatus": "MOVED_DOWN",
+          "appearancesOnChart": 383,
+          "consecutiveAppearancesOnChart": 36,
+          "entryStatus": "MOVED_UP",
           "peakDate": "2021-12-24",
           "entryRank": 55,
           "entryDate": "2017-01-01"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
     "SE": {
       "entries": [
         {
-          "rank": 151,
+          "rank": 196,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 17422,
+          "streams": 34487,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-55",
-          "previousRank": 96,
+          "rankDiff": "-45",
+          "previousRank": 151,
           "peakRank": 1,
-          "appearancesOnChart": 581,
-          "consecutiveAppearancesOnChart": 60,
+          "appearancesOnChart": 582,
+          "consecutiveAppearancesOnChart": 61,
           "entryStatus": "MOVED_DOWN",
           "peakDate": "2017-12-03",
           "entryRank": 199,
           "entryDate": "2017-11-05"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
     "CH": {
       "entries": [
         {
-          "rank": 147,
+          "rank": 169,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 8102,
+          "streams": 11310,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-67",
-          "previousRank": 80,
+          "rankDiff": "-22",
+          "previousRank": 147,
           "peakRank": 1,
-          "appearancesOnChart": 544,
-          "consecutiveAppearancesOnChart": 60,
+          "appearancesOnChart": 545,
+          "consecutiveAppearancesOnChart": 61,
           "entryStatus": "MOVED_DOWN",
           "peakDate": "2017-12-10",
           "entryRank": 127,
           "entryDate": "2017-11-19"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
-    "AE": {
+    "TR": {
       "entries": [
         {
-          "rank": 179,
+          "rank": 67,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 2525,
+          "streams": 138772,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "-53",
-          "previousRank": 126,
+          "rankDiff": "",
+          "previousRank": -1,
+          "peakRank": 49,
+          "appearancesOnChart": 23,
+          "consecutiveAppearancesOnChart": 1,
+          "entryStatus": "RE_ENTRY",
+          "peakDate": "2025-12-31",
+          "entryRank": 159,
+          "entryDate": "2017-12-10"
+        }
+      ],
+      "updatedDate": "2026-12-31"
+    },
+    "AE": {
+      "entries": [
+        {
+          "rank": 71,
+          "name": "All I Want for Christmas Is You",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 4278,
+          "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
+          "rankDiff": "+108",
+          "previousRank": 179,
           "peakRank": 1,
-          "appearancesOnChart": 394,
-          "consecutiveAppearancesOnChart": 55,
-          "entryStatus": "MOVED_DOWN",
+          "appearancesOnChart": 395,
+          "consecutiveAppearancesOnChart": 56,
+          "entryStatus": "MOVED_UP",
           "peakDate": "2019-12-24",
           "entryRank": 106,
           "entryDate": "2019-11-28"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     },
     "UA": {
       "entries": [
         {
-          "rank": 12,
+          "rank": 2,
           "name": "All I Want for Christmas Is You",
           "artists": [
             "Mariah Carey"
           ],
-          "streams": 12927,
+          "streams": 55617,
           "uri": "spotify:track:0bYg9bo50gSsH3LtXe2SQn",
-          "rankDiff": "+24",
-          "previousRank": 36,
+          "rankDiff": "+10",
+          "previousRank": 12,
           "peakRank": 2,
-          "appearancesOnChart": 267,
-          "consecutiveAppearancesOnChart": 38,
+          "appearancesOnChart": 268,
+          "consecutiveAppearancesOnChart": 39,
           "entryStatus": "MOVED_UP",
           "peakDate": "2022-12-31",
           "entryRank": 175,
           "entryDate": "2020-11-21"
+        },
+        {
+          "rank": 105,
+          "name": "Christmas (Baby Please Come Home)",
+          "artists": [
+            "Mariah Carey"
+          ],
+          "streams": 9144,
+          "uri": "spotify:track:3PIDciSFdrQxSQSihim3hN",
+          "rankDiff": "",
+          "previousRank": -1,
+          "peakRank": 39,
+          "appearancesOnChart": 7,
+          "consecutiveAppearancesOnChart": 1,
+          "entryStatus": "RE_ENTRY",
+          "peakDate": "2024-12-31",
+          "entryRank": 130,
+          "entryDate": "2020-12-31"
         }
       ],
-      "updatedDate": "2026-12-30"
+      "updatedDate": "2026-12-31"
     }
   }
 }
